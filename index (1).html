@@ -1,0 +1,2249 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Monthsary, Sayang! 🐼☁️🍷</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display, Quicksand & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Quicksand:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --sky-top: #EBF5FB;
+      --sky-mid: #D6EAF8;
+      --sky-bottom: #C3E0F5;
+      --sky-accent: #5B9BD5;
+      --sky-deep: #3B7BB8;
+      --cloud-white: #FFFFFF;
+      --burgundy-main: #72182C;
+      --burgundy-light: #90223A;
+      --burgundy-soft: #F9EBEE;
+      --ink-dark: #2C2228;
+      --ink-muted: #5C6B7A;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(165deg, #EBF5FB 0%, #D6EAF8 52%, #C3E0F5 100%);
+      color: var(--ink-dark);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-serif-romance {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-cute {
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    /* Cloud White Card with Sky Blue & Burgundy Border Glow */
+    .sky-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(248, 252, 255, 0.95) 100%);
+      border: 1.5px solid rgba(91, 155, 213, 0.35);
+      box-shadow: 0 24px 55px -14px rgba(114, 24, 44, 0.14), 0 10px 25px -10px rgba(91, 155, 213, 0.25), inset 0 1px 0 #FFFFFF;
+    }
+
+    /* Deep Burgundy Primary Button */
+    .btn-burgundy {
+      background: linear-gradient(135deg, #90223A 0%, #72182C 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 10px 22px -5px rgba(114, 24, 44, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-burgundy:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px -5px rgba(114, 24, 44, 0.58);
+      filter: brightness(1.06);
+    }
+    .btn-burgundy:active {
+      transform: translateY(0);
+    }
+
+    /* Sky Blue Secondary Button */
+    .btn-skyblue {
+      background: linear-gradient(135deg, #5B9BD5 0%, #3E7CB8 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 8px 18px -4px rgba(62, 124, 184, 0.38);
+      transition: all 0.25s ease;
+    }
+    .btn-skyblue:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    /* Floating Animations */
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(1.2deg); }
+    }
+    .animate-float {
+      animation: floatSoft 3.8s ease-in-out infinite;
+    }
+
+    @keyframes cloudDriftSlow {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(18px); }
+    }
+    .animate-cloud-1 {
+      animation: cloudDriftSlow 9s ease-in-out infinite;
+    }
+    .animate-cloud-2 {
+      animation: cloudDriftSlow 12s ease-in-out infinite reverse;
+    }
+
+    @keyframes shakeSoft {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+    .animate-shake {
+      animation: shakeSoft 0.42s ease-in-out;
+    }
+
+    /* Equalizer Bars */
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 15px; }
+    }
+    .eq-bar-1 { animation: eqBar 0.6s ease-in-out infinite; }
+    .eq-bar-2 { animation: eqBar 0.45s ease-in-out infinite 0.15s; }
+    .eq-bar-3 { animation: eqBar 0.7s ease-in-out infinite 0.3s; }
+
+    /* Screen Transitions */
+    .screen {
+      display: none;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.42s ease, transform 0.42s ease;
+    }
+    .screen.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(214, 234, 248, 0.5);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(114, 24, 44, 0.45);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(114, 24, 44, 0.75);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-left-8{left:-2rem}.-right-10{right:-2.5rem}.-right-6{right:-1.5rem}.bottom-1{bottom:0.25rem}.bottom-14{bottom:3.5rem}.bottom-3{bottom:0.75rem}.bottom-3\.5{bottom:0.875rem}.bottom-4{bottom:1rem}.bottom-8{bottom:2rem}.left-1\/2{left:50%}.left-3{left:0.75rem}.left-3\.5{left:0.875rem}.left-4{left:1rem}.right-2{right:0.5rem}.right-3{right:0.75rem}.right-3\.5{right:0.875rem}.right-4{right:1rem}.top-14{top:3.5rem}.top-3{top:0.75rem}.top-3\.5{top:0.875rem}.top-5{top:1.25rem}.top-6{top:1.5rem}.z-0{z-index:0}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.-mb-3{margin-bottom:-0.75rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-3\.5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mt-6{margin-top:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/4\.3\]{aspect-ratio:4/4.3}.h-11{height:2.75rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-24{height:6rem}.h-28{height:7rem}.h-3{height:0.75rem}.h-32{height:8rem}.h-4{height:1rem}.h-44{height:11rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-72{height:18rem}.h-8{height:2rem}.h-full{height:100%}.h-1\.5{height:0.375rem}.h-7{height:1.75rem}.max-h-80{max-height:20rem}.max-h-\[90vh\]{max-height:90vh}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-24{width:6rem}.w-36{width:9rem}.w-4{width:1rem}.w-40{width:10rem}.w-44{width:11rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-52{width:13rem}.w-56{width:14rem}.w-6{width:1.5rem}.w-60{width:15rem}.w-8{width:2rem}.w-full{width:100%}.w-7{width:1.75rem}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.max-w-xs{max-width:20rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-2{--tw-rotate:-2deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-0{--tw-rotate:0deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-2{--tw-rotate:2deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.touch-none{touch-action:none}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-bl-xl{border-bottom-left-radius:0.75rem}.rounded-br-xl{border-bottom-right-radius:0.75rem}.rounded-tl-xl{border-top-left-radius:0.75rem}.rounded-tr-xl{border-top-right-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-2{border-left-width:2px}.border-r-2{border-right-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-\[\#5B9BD5\]\/25{border-color:rgb(91 155 213 / 0.25)}.border-\[\#5B9BD5\]\/30{border-color:rgb(91 155 213 / 0.3)}.border-\[\#5B9BD5\]\/35{border-color:rgb(91 155 213 / 0.35)}.border-\[\#5B9BD5\]\/45{border-color:rgb(91 155 213 / 0.45)}.border-\[\#5B9BD5\]\/55{border-color:rgb(91 155 213 / 0.55)}.border-\[\#5B9BD5\]\/60{border-color:rgb(91 155 213 / 0.6)}.border-\[\#72182C\]\/25{border-color:rgb(114 24 44 / 0.25)}.border-\[\#72182C\]\/30{border-color:rgb(114 24 44 / 0.3)}.border-\[\#72182C\]\/45{border-color:rgb(114 24 44 / 0.45)}.border-white\/40{border-color:rgb(255 255 255 / 0.4)}.border-\[\#5B9BD5\]\/40{border-color:rgb(91 155 213 / 0.4)}.border-\[\#72182C\]\/35{border-color:rgb(114 24 44 / 0.35)}.bg-\[\#2C2228\]\/60{background-color:rgb(44 34 40 / 0.6)}.bg-\[\#5B9BD5\]{--tw-bg-opacity:1;background-color:rgb(91 155 213 / var(--tw-bg-opacity, 1))}.bg-\[\#5B9BD5\]\/40{background-color:rgb(91 155 213 / 0.4)}.bg-\[\#72182C\]{--tw-bg-opacity:1;background-color:rgb(114 24 44 / var(--tw-bg-opacity, 1))}.bg-\[\#EBF5FB\]{--tw-bg-opacity:1;background-color:rgb(235 245 251 / var(--tw-bg-opacity, 1))}.bg-\[\#EBF5FB\]\/85{background-color:rgb(235 245 251 / 0.85)}.bg-\[\#F4F9FD\]{--tw-bg-opacity:1;background-color:rgb(244 249 253 / var(--tw-bg-opacity, 1))}.bg-\[\#F9EBEE\]{--tw-bg-opacity:1;background-color:rgb(249 235 238 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-\[\#EBF5FB\]\/75{background-color:rgb(235 245 251 / 0.75)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-\[\#5B9BD5\]{--tw-gradient-from:#5B9BD5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(91 155 213 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#D6EAF8\]{--tw-gradient-from:#D6EAF8 var(--tw-gradient-from-position);--tw-gradient-to:rgb(214 234 248 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-\[\#EBF5FB\]{--tw-gradient-from:#EBF5FB var(--tw-gradient-from-position);--tw-gradient-to:rgb(235 245 251 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-\[\#EBF5FB\]{--tw-gradient-to:rgb(235 245 251 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #EBF5FB var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#72182C\]{--tw-gradient-to:#72182C var(--tw-gradient-to-position)}.to-\[\#F8FBFF\]{--tw-gradient-to:#F8FBFF var(--tw-gradient-to-position)}.to-\[\#F9EBEE\]{--tw-gradient-to:#F9EBEE var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-0\.5{padding:0.125rem}.p-2\.5{padding:0.625rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-3{padding:0.75rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-0\.5{padding-left:0.125rem;padding-right:0.125rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.pb-8{padding-bottom:2rem}.pr-2{padding-right:0.5rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-\[0\.45em\]{letter-spacing:0.45em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#2C2228\]{--tw-text-opacity:1;color:rgb(44 34 40 / var(--tw-text-opacity, 1))}.text-\[\#3B7BB8\]{--tw-text-opacity:1;color:rgb(59 123 184 / var(--tw-text-opacity, 1))}.text-\[\#5B9BD5\]{--tw-text-opacity:1;color:rgb(91 155 213 / var(--tw-text-opacity, 1))}.text-\[\#5C6B7A\]{--tw-text-opacity:1;color:rgb(92 107 122 / var(--tw-text-opacity, 1))}.text-\[\#72182C\]{--tw-text-opacity:1;color:rgb(114 24 44 / var(--tw-text-opacity, 1))}.text-\[\#D6EAF8\]{--tw-text-opacity:1;color:rgb(214 234 248 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/70{color:rgb(255 255 255 / 0.7)}.text-white\/75{color:rgb(255 255 255 / 0.75)}.text-white\/80{color:rgb(255 255 255 / 0.8)}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.placeholder-\[\#A5C6E5\]::placeholder{--tw-placeholder-opacity:1;color:rgb(165 198 229 / var(--tw-placeholder-opacity, 1))}.accent-\[\#72182C\]{accent-color:#72182C}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-\[\#72182C\] *::selection{--tw-bg-opacity:1;background-color:rgb(114 24 44 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-\[\#72182C\]::selection{--tw-bg-opacity:1;background-color:rgb(114 24 44 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:rotate-0:hover{--tw-rotate:0deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-\[1\.03\]:hover{--tw-scale-x:1.03;--tw-scale-y:1.03;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-\[\#72182C\]:hover{--tw-border-opacity:1;border-color:rgb(114 24 44 / var(--tw-border-opacity, 1))}.hover\:bg-\[\#3B7BB8\]:hover{--tw-bg-opacity:1;background-color:rgb(59 123 184 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#90223A\]:hover{--tw-bg-opacity:1;background-color:rgb(144 34 58 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#D6EAF8\]:hover{--tw-bg-opacity:1;background-color:rgb(214 234 248 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#F9EBEE\]:hover{--tw-bg-opacity:1;background-color:rgb(249 235 238 / var(--tw-bg-opacity, 1))}.hover\:text-\[\#72182C\]:hover{--tw-text-opacity:1;color:rgb(114 24 44 / var(--tw-text-opacity, 1))}.focus\:border-\[\#72182C\]:focus{--tw-border-opacity:1;border-color:rgb(114 24 44 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:h-80{height:20rem}.sm\:max-h-96{max-height:24rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:p-10{padding:2.5rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[15px\]{font-size:15px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}</style><script>window.__SAVED_STATE__ = {"welcomeTitle":"hiluuuu","welcomeSubtitle":"HAPPY 1 TAHUN 8 BULAAAN, SAYAAAANG!","welcomeDesc":"HIHIHIHIHI ada yang spesial di akhir, nantikan yaa!!","customPandaSticker":"","wishes":["Aku harap perasaan kita tetap sama hangatnya dan makin sayang satu sama lain setiap harinya.","Aku harap hubungan kita selalu dikelilingi hal-hal baik dan dijauhkan dari segala yang buruk.","Aku harap kita selalu punya waktu buat cerita hal random apa pun, sekecil apa pun itu.","Aku harap kamu makin sabar sama aku yang masih terus belajar jadi versi terbaik buat kamu.","Aku harap semua mimpi dan rencana yang pernah kita bicarain dan doain itu bisa terwujud satu per satu."],"letter":"YEYEYEYYEY SUDAH SETAUNN DELAPANN BULAAAN SAYAAAANG!!\n\nMakasih banyak ya udah bertahan sama tingkah ku yang gada abisnya ini, makasih udah selalu mau dengerin semua keluh kesah aku dan ocehan random sa setiap hari. Sa juga bersyukur banget selama ini kamu selalu sabar sama aku, bertahan dengan sikap moodyan  dan nah apa apa nya aku... :(  Telimakaciii sayang, and I'm sorry if I'm still not perfect—sorry for the times I overthink or get moody. Aku masih terus belajar buat jadi pasangan yang lebih baik untuk kamu.\n\nsedari hari ini, sa berharap hubungan kita makin kuat, makin saling ngerti, dan semua mimpi kita berdua bisa terwujud pelan-pelan. Aku juga mau bilang kalau kamu nggak pernah sendirian—aku selalu di sini buat jadi tempat kamu pulang.\n\nGracefully, \nbebi 🤍","songs":[{"id":"song-1","featured":true,"title":"i.f.l.y","artist":"Bazzi","tilt":"-rotate-2","photo":"","customAudio":"","notes":[523.25,659.25,783.99,659.25,587.33,698.46,880,783.99],"tempo":420},{"id":"song-2","featured":true,"title":"It's You","artist":"Ali Gatie","tilt":"rotate-0","photo":"","customAudio":"","notes":[440,523.25,659.25,587.33,523.25,493.88,523.25,392],"tempo":480},{"id":"song-3","featured":true,"title":"I Love You 3000","artist":"Stephanie Poetri","tilt":"rotate-2","photo":"","customAudio":"","notes":[587.33,659.25,739.99,880,739.99,659.25,587.33,659.25],"tempo":440},{"id":"song-4","featured":false,"title":"Señorita","artist":"Shawn Mendes & Camila Cabello","photo":"","customAudio":"","notes":[440,493.88,523.25,587.33,659.25,587.33,523.25,493.88],"tempo":360},{"id":"song-5","featured":false,"title":"Our Summer","artist":"TOMORROW X TOGETHER (TXT)","photo":"","customAudio":"","notes":[523.25,587.33,659.25,783.99,880,783.99,659.25,587.33],"tempo":380}]};</script></head>
+<body class="flex flex-col items-center justify-center p-4 sm:p-6 relative selection:bg-[#72182C] selection:text-white">
+
+  <!-- Ambient Floating Sky Clouds & Sparkles Background -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <!-- Top Left Fluffy Cloud -->
+    <svg class="absolute top-6 -left-8 w-52 h-28 text-white/80 animate-cloud-1" viewBox="0 0 220 110" fill="currentColor">
+      <path d="M45 92 H175 C195 92 208 78 208 62 C208 47 196 35 181 34 C176 15 158 4 138 6 C124 7 112 15 106 27 C99 22 90 20 80 22 C64 25 53 38 52 54 C36 55 24 67 24 81 C24 88 33 92 45 92 Z"></path>
+    </svg>
+    <!-- Top Right Fluffy Cloud -->
+    <svg class="absolute top-14 -right-10 w-60 h-32 text-white/75 animate-cloud-2" viewBox="0 0 220 110" fill="currentColor">
+      <path d="M45 92 H175 C195 92 208 78 208 62 C208 47 196 35 181 34 C176 15 158 4 138 6 C124 7 112 15 106 27 C99 22 90 20 80 22 C64 25 53 38 52 54 C36 55 24 67 24 81 C24 88 33 92 45 92 Z"></path>
+    </svg>
+    <!-- Bottom Left Cloud -->
+    <svg class="absolute bottom-8 left-4 w-48 h-24 text-white/70 animate-cloud-2" viewBox="0 0 220 110" fill="currentColor">
+      <path d="M45 92 H175 C195 92 208 78 208 62 C208 47 196 35 181 34 C176 15 158 4 138 6 C124 7 112 15 106 27 C99 22 90 20 80 22 C64 25 53 38 52 54 C36 55 24 67 24 81 C24 88 33 92 45 92 Z"></path>
+    </svg>
+    <!-- Bottom Right Cloud -->
+    <svg class="absolute bottom-14 -right-6 w-56 h-28 text-white/80 animate-cloud-1" viewBox="0 0 220 110" fill="currentColor">
+      <path d="M45 92 H175 C195 92 208 78 208 62 C208 47 196 35 181 34 C176 15 158 4 138 6 C124 7 112 15 106 27 C99 22 90 20 80 22 C64 25 53 38 52 54 C36 55 24 67 24 81 C24 88 33 92 45 92 Z"></path>
+    </svg>
+  </div>
+
+  <!-- Top Progress Dots -->
+  <div id="progressBar" class="relative z-10 flex items-center gap-2.5 mb-5 px-4 py-2 rounded-full bg-white/90 border border-[#5B9BD5]/35 shadow-sm backdrop-blur-md">
+    <span class="step-dot w-6 h-2.5 rounded-full bg-[#72182C] transition-all duration-300" data-step="0"></span>
+    <span class="step-dot w-2 h-2 rounded-full bg-[#5B9BD5]/40 transition-all duration-300" data-step="1"></span>
+    <span class="step-dot w-2 h-2 rounded-full bg-[#5B9BD5]/40 transition-all duration-300" data-step="2"></span>
+    <span class="step-dot w-2 h-2 rounded-full bg-[#5B9BD5]/40 transition-all duration-300" data-step="3"></span>
+    <span class="step-dot w-2 h-2 rounded-full bg-[#5B9BD5]/40 transition-all duration-300" data-step="4"></span>
+    <span class="step-dot w-2 h-2 rounded-full bg-[#5B9BD5]/40 transition-all duration-300" data-step="5"></span>
+  </div>
+
+  <!-- Main Container -->
+  <main class="relative z-10 w-full max-w-xl mx-auto">
+
+    <!-- ==================== SCREEN 1: WELCOME ==================== -->
+    <section id="screen-0" class="screen active sky-card rounded-3xl p-7 sm:p-10 text-center relative overflow-hidden">
+      <!-- Subtle Corner Frame Accents (Burgundy + Sky Blue) -->
+      <div class="absolute top-3.5 left-3.5 w-6 h-6 border-t-2 border-l-2 border-[#72182C]/45 rounded-tl-xl"></div>
+      <div class="absolute top-3.5 right-3.5 w-6 h-6 border-t-2 border-r-2 border-[#5B9BD5]/60 rounded-tr-xl"></div>
+      <div class="absolute bottom-3.5 left-3.5 w-6 h-6 border-b-2 border-l-2 border-[#5B9BD5]/60 rounded-bl-xl"></div>
+      <div class="absolute bottom-3.5 right-3.5 w-6 h-6 border-b-2 border-r-2 border-[#72182C]/45 rounded-br-xl"></div>
+
+      <!-- High-DPI Chibi Kawaii Panda Illustration (Sky Blue Scarf + Burgundy Heart) -->
+      <div id="welcomePandaWrapper" class="w-44 h-44 mx-auto mb-2 animate-float flex items-center justify-center">
+        <canvas id="canvasPandaWelcome" class="w-full h-full" width="330" height="330"></canvas>
+      </div>
+
+      <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-[#EBF5FB] border border-[#5B9BD5]/45 text-[#3B7BB8] mb-3">
+        <span>☁️</span> Sky Blue &amp; Burgundy • For Us <span>🍷</span>
+      </span>
+
+      <h1 id="welcomeTitle" class="font-cute text-4xl sm:text-5xl font-bold text-[#5B9BD5] mb-2">hiluuuu</h1>
+
+      <h2 id="welcomeSubtitle" class="font-serif-romance text-2xl sm:text-3xl font-bold text-[#72182C] mb-3.5">HAPPY 1 TAHUN 8 BULAAAN, SAYAAAANG!</h2>
+
+      <p id="welcomeDesc" class="text-sm sm:text-base text-[#5C6B7A] max-w-md mx-auto leading-relaxed mb-7">HIHIHIHIHI ada yang spesial di akhir, nantikan yaa!!</p>
+
+      <button onclick="startMiniGame()" class="btn-burgundy px-8 py-3.5 rounded-full text-base inline-flex items-center gap-2.5 cursor-pointer">
+        <span>Start Game</span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+        </svg>
+      </button>
+    </section>
+
+    <!-- ==================== SCREEN 2: MINI-GAME (CATCH THE LOVE & CLOUDS) ==================== -->
+    <section id="screen-1" class="screen sky-card rounded-3xl p-5 sm:p-7 text-center">
+      <div class="flex items-center justify-center gap-2 mb-1">
+        <span class="text-xl">🐼</span>
+        <h2 class="font-serif-romance text-xl sm:text-2xl font-bold text-[#72182C]">
+          Catch the Love &amp; Clouds!
+        </h2>
+        <span class="text-xl">☁️</span>
+      </div>
+      <p class="text-xs sm:text-sm text-[#5C6B7A] mb-3">
+        Geser keranjang panda ke kiri &amp; kanan (pakai jari, mouse, atau panah keyboard) untuk menangkap <strong>8 hati burgundy &amp; awan biru</strong>!
+      </p>
+
+      <!-- Progress Bar & Score Counter -->
+      <div class="max-w-md mx-auto mb-3.5">
+        <div class="flex items-center justify-between text-xs font-bold text-[#3B7BB8] mb-1.5 px-1">
+          <span>Terkumpul</span>
+          <span id="catchScoreText" class="text-sm text-[#72182C]">0 / 8</span>
+        </div>
+        <div class="w-full h-3 rounded-full bg-[#EBF5FB] overflow-hidden p-0.5 border border-[#5B9BD5]/35">
+          <div id="catchProgressFill" class="h-full rounded-full bg-gradient-to-r from-[#5B9BD5] to-[#72182C] transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Interactive HTML5 Canvas Game Arena -->
+      <div id="catchArena" class="relative w-full max-w-md mx-auto h-72 sm:h-80 rounded-2xl overflow-hidden border-2 border-[#5B9BD5]/45 bg-gradient-to-b from-[#D6EAF8] via-[#EBF5FB] to-[#F9EBEE] select-none touch-none shadow-inner mb-4">
+        <canvas id="catchGameCanvas" class="w-full h-full block"></canvas>
+
+        <!-- Win Overlay inside Arena -->
+        <div id="catchWinOverlay" class="hidden absolute inset-0 bg-white/92 backdrop-blur-sm flex flex-col items-center justify-center p-5 text-center">
+          <div class="text-4xl mb-2">🐼☁️🍷</div>
+          <h3 class="font-serif-romance text-xl font-bold text-[#72182C] mb-1">Yeayy Berhasil!</h3>
+          <p class="text-xs sm:text-sm text-[#5C6B7A] mb-4">Kamu udah kumpulin semua cinta &amp; awan buat panda!</p>
+          <button onclick="stopCatchGame(); goToScreen(2)" class="btn-burgundy px-6 py-2.5 rounded-full text-sm cursor-pointer">
+            Lanjut ke Kejutan →
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Touch Buttons + Skip Option -->
+      <div class="flex items-center justify-between max-w-md mx-auto">
+        <div class="flex items-center gap-2">
+          <button onpointerdown="nudgeCatcher(-14)" class="px-4 py-2 rounded-xl bg-[#EBF5FB] hover:bg-[#D6EAF8] text-[#3B7BB8] border border-[#5B9BD5]/30 font-bold text-xs cursor-pointer">
+            ◀ Kiri
+          </button>
+          <button onpointerdown="nudgeCatcher(14)" class="px-4 py-2 rounded-xl bg-[#EBF5FB] hover:bg-[#D6EAF8] text-[#3B7BB8] border border-[#5B9BD5]/30 font-bold text-xs cursor-pointer">
+            Kanan ▶
+          </button>
+        </div>
+        <button onclick="stopCatchGame(); goToScreen(2)" class="text-xs text-[#5C6B7A] hover:text-[#72182C] underline underline-offset-4 cursor-pointer">
+          Skip game →
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 3: PASSWORD ==================== -->
+    <section id="screen-2" class="screen sky-card rounded-3xl p-7 sm:p-10 text-center relative">
+      <!-- Cute Peeking Chibi Panda Canvas over Password Box -->
+      <div class="w-40 h-28 mx-auto -mb-3 relative z-10">
+        <canvas id="canvasPandaPeeking" class="w-full h-full" width="300" height="195"></canvas>
+      </div>
+
+      <div class="bg-gradient-to-b from-[#EBF5FB] to-[#F8FBFF] border border-[#5B9BD5]/35 rounded-2xl p-6 sm:p-7 relative z-0">
+        <h2 class="font-serif-romance text-2xl sm:text-3xl font-bold text-[#72182C] mb-2">
+          You know what the password is???
+        </h2>
+        <p class="text-sm text-[#3B7BB8] font-bold mb-5">
+          Hint: tanggal lahir kita berdua
+        </p>
+
+        <div class="max-w-xs mx-auto space-y-3.5">
+          <input id="passwordInput" type="text" inputmode="numeric" maxlength="4" placeholder="DDMM" onkeydown="if(event.key==='Enter') checkPassword()" class="w-full text-center tracking-[0.45em] text-xl font-bold py-3.5 px-4 rounded-xl bg-white border-2 border-[#5B9BD5]/55 text-[#72182C] placeholder-[#A5C6E5] focus:outline-none focus:border-[#72182C] transition">
+
+          <p id="passwordError" class="hidden text-xs text-[#72182C] bg-[#F9EBEE] border border-[#72182C]/30 rounded-xl py-2 px-3">
+            Hehe belum tepat sayang, coba ingat-ingat tanggal lahir kita berdua 🐼💭
+          </p>
+
+          <button onclick="checkPassword()" class="btn-burgundy w-full py-3.5 rounded-xl text-base cursor-pointer">
+            Submit
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 4: MY WISH FOR US ==================== -->
+    <section id="screen-3" class="screen sky-card rounded-3xl p-6 sm:p-8 text-center">
+      <div class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#F9EBEE] border border-[#72182C]/25 text-xl mb-2">
+        🍷
+      </div>
+      <h2 class="font-serif-romance text-2xl sm:text-3xl font-bold text-[#72182C] mb-1">
+        My wish for Us
+      </h2>
+      <p class="text-xs sm:text-sm text-[#3B7BB8] font-medium mb-5">
+        Tap each heart to reveal my wishes 🐼☁️
+      </p>
+
+      <!-- Wish Cards Container -->
+      <div id="wishesContainer" class="space-y-3 text-left max-w-md mx-auto mb-6"><div class="wish-item rounded-2xl border border-[#5B9BD5]/35 bg-[#EBF5FB]/75 p-4 cursor-pointer transition-all duration-300 hover:border-[#72182C]" data-open="false">
+          <div class="flex items-start gap-3">
+            <div class="wish-heart mt-0.5 w-7 h-7 rounded-full bg-white border border-[#72182C]/35 flex items-center justify-center shrink-0 transition-transform">
+              <span class="text-[#72182C] text-sm">♡</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#3B7BB8]">I wish... #1</span>
+                <span class="wish-badge text-[11px] text-[#5C6B7A]">Tap untuk buka</span>
+              </div>
+              <p class="wish-body hidden mt-2 text-sm text-[#2C2228] leading-relaxed">
+                Aku harap perasaan kita tetap sama hangatnya dan makin sayang satu sama lain setiap harinya.
+              </p>
+            </div>
+          </div>
+        </div><div class="wish-item rounded-2xl border border-[#5B9BD5]/35 bg-[#EBF5FB]/75 p-4 cursor-pointer transition-all duration-300 hover:border-[#72182C]" data-open="false">
+          <div class="flex items-start gap-3">
+            <div class="wish-heart mt-0.5 w-7 h-7 rounded-full bg-white border border-[#72182C]/35 flex items-center justify-center shrink-0 transition-transform">
+              <span class="text-[#72182C] text-sm">♡</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#3B7BB8]">I wish... #2</span>
+                <span class="wish-badge text-[11px] text-[#5C6B7A]">Tap untuk buka</span>
+              </div>
+              <p class="wish-body hidden mt-2 text-sm text-[#2C2228] leading-relaxed">
+                Aku harap hubungan kita selalu dikelilingi hal-hal baik dan dijauhkan dari segala yang buruk.
+              </p>
+            </div>
+          </div>
+        </div><div class="wish-item rounded-2xl border border-[#5B9BD5]/35 bg-[#EBF5FB]/75 p-4 cursor-pointer transition-all duration-300 hover:border-[#72182C]" data-open="false">
+          <div class="flex items-start gap-3">
+            <div class="wish-heart mt-0.5 w-7 h-7 rounded-full bg-white border border-[#72182C]/35 flex items-center justify-center shrink-0 transition-transform">
+              <span class="text-[#72182C] text-sm">♡</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#3B7BB8]">I wish... #3</span>
+                <span class="wish-badge text-[11px] text-[#5C6B7A]">Tap untuk buka</span>
+              </div>
+              <p class="wish-body hidden mt-2 text-sm text-[#2C2228] leading-relaxed">
+                Aku harap kita selalu punya waktu buat cerita hal random apa pun, sekecil apa pun itu.
+              </p>
+            </div>
+          </div>
+        </div><div class="wish-item rounded-2xl border border-[#5B9BD5]/35 bg-[#EBF5FB]/75 p-4 cursor-pointer transition-all duration-300 hover:border-[#72182C]" data-open="false">
+          <div class="flex items-start gap-3">
+            <div class="wish-heart mt-0.5 w-7 h-7 rounded-full bg-white border border-[#72182C]/35 flex items-center justify-center shrink-0 transition-transform">
+              <span class="text-[#72182C] text-sm">♡</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#3B7BB8]">I wish... #4</span>
+                <span class="wish-badge text-[11px] text-[#5C6B7A]">Tap untuk buka</span>
+              </div>
+              <p class="wish-body hidden mt-2 text-sm text-[#2C2228] leading-relaxed">
+                Aku harap kamu makin sabar sama aku yang masih terus belajar jadi versi terbaik buat kamu.
+              </p>
+            </div>
+          </div>
+        </div><div class="wish-item rounded-2xl border border-[#5B9BD5]/35 bg-[#EBF5FB]/75 p-4 cursor-pointer transition-all duration-300 hover:border-[#72182C]" data-open="false">
+          <div class="flex items-start gap-3">
+            <div class="wish-heart mt-0.5 w-7 h-7 rounded-full bg-white border border-[#72182C]/35 flex items-center justify-center shrink-0 transition-transform">
+              <span class="text-[#72182C] text-sm">♡</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#3B7BB8]">I wish... #5</span>
+                <span class="wish-badge text-[11px] text-[#5C6B7A]">Tap untuk buka</span>
+              </div>
+              <p class="wish-body hidden mt-2 text-sm text-[#2C2228] leading-relaxed">
+                Aku harap semua mimpi dan rencana yang pernah kita bicarain dan doain itu bisa terwujud satu per satu.
+              </p>
+            </div>
+          </div>
+        </div></div>
+
+      <div class="flex items-center justify-between max-w-md mx-auto pt-2">
+        <button onclick="revealAllWishes()" class="text-xs text-[#3B7BB8] hover:text-[#72182C] font-semibold underline underline-offset-4 cursor-pointer">
+          Buka semua harapan
+        </button>
+        <button onclick="goToScreen(4)" class="btn-burgundy px-6 py-2.5 rounded-full text-sm inline-flex items-center gap-1.5 cursor-pointer">
+          <span>Baca Surat</span>
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 5: LOVE LETTER ==================== -->
+    <section id="screen-4" class="screen sky-card rounded-3xl p-5 sm:p-8">
+      <div class="text-center mb-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#5B9BD5]">A Letter For You</span>
+        <h2 class="font-serif-romance text-2xl sm:text-3xl font-bold text-[#72182C]">
+          Happy Monthsary, Sayang
+        </h2>
+      </div>
+
+      <!-- Aesthetic Sky & Burgundy Letter Paper -->
+      <div class="relative rounded-2xl p-6 sm:p-8 text-[#2C2228] shadow-md border border-[#5B9BD5]/35" style="background: linear-gradient(180deg, #FFFFFF 0%, #F4F9FD 75%, #FBF3F5 100%);">
+        <div class="absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-[#72182C]/45"></div>
+        <div class="absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-[#5B9BD5]/55"></div>
+        <div class="absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-[#5B9BD5]/55"></div>
+
+        <!-- Cute Sleeping Panda Canvas on Bottom Right Corner -->
+        <div class="w-24 h-16 absolute bottom-1 right-2 pointer-events-none">
+          <canvas id="canvasPandaSleeping" class="w-full h-full" width="195" height="127"></canvas>
+        </div>
+
+        <div id="letterContentDisplay" class="max-h-80 sm:max-h-96 overflow-y-auto pr-2 pb-8 text-sm sm:text-[15px] leading-relaxed font-medium whitespace-pre-line">YEYEYEYYEY SUDAH SETAUNN DELAPANN BULAAAN SAYAAAANG!!
+
+Makasih banyak ya udah bertahan sama tingkah ku yang gada abisnya ini, makasih udah selalu mau dengerin semua keluh kesah aku dan ocehan random sa setiap hari. Sa juga bersyukur banget selama ini kamu selalu sabar sama aku, bertahan dengan sikap moodyan  dan nah apa apa nya aku... :(  Telimakaciii sayang, and I'm sorry if I'm still not perfect—sorry for the times I overthink or get moody. Aku masih terus belajar buat jadi pasangan yang lebih baik untuk kamu.
+
+sedari hari ini, sa berharap hubungan kita makin kuat, makin saling ngerti, dan semua mimpi kita berdua bisa terwujud pelan-pelan. Aku juga mau bilang kalau kamu nggak pernah sendirian—aku selalu di sini buat jadi tempat kamu pulang.
+
+Gracefully, 
+bebi 🤍</div>
+      </div>
+
+      <div class="flex items-center justify-between mt-6">
+        <button onclick="goToScreen(3)" class="text-xs sm:text-sm text-[#3B7BB8] hover:text-[#72182C] font-semibold cursor-pointer">
+          ← Kembali
+        </button>
+        <button onclick="goToScreen(5)" class="btn-burgundy px-7 py-3 rounded-full text-sm sm:text-base inline-flex items-center gap-2 cursor-pointer">
+          <span>Our Songs &amp; Memories</span>
+          <span>🎧</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 6: OUR SONGS & MEMORIES ==================== -->
+    <section id="screen-5" class="screen sky-card rounded-3xl p-5 sm:p-8 text-center">
+      <!-- Cute Cuddling Panda Couple Canvas at Top -->
+      <div class="w-36 h-24 mx-auto mb-1">
+        <canvas id="canvasPandaCouple" class="w-full h-full" width="300" height="180"></canvas>
+      </div>
+
+      <div class="flex items-center justify-center gap-2 mb-1">
+        <h2 class="font-serif-romance text-2xl sm:text-3xl font-bold text-[#72182C]">
+          Our Songs &amp; Memories
+        </h2>
+        <span class="text-xl">🎧</span>
+      </div>
+      <p class="text-xs sm:text-sm text-[#5C6B7A] mb-5">
+        Putar lagu favorit kita sambil lihat kenangan berdua 🐼☁️🍷
+      </p>
+
+      <!-- TOP 3 FEATURED POLAROID CARDS (Stand Out) -->
+      <div id="featuredSongsGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6"><div class="rounded-2xl p-3 bg-white text-[#2C2228] border border-[#5B9BD5]/35 shadow-md transition-transform duration-300 hover:scale-[1.03] hover:rotate-0 -rotate-2">
+          <div class="relative w-full aspect-[4/4.3] rounded-xl overflow-hidden mb-3 border border-[#5B9BD5]/25 bg-[#EBF5FB]">
+            
+        <svg viewBox="0 0 200 220" class="w-full h-full object-cover">
+          <defs>
+            <linearGradient id="skyBurgundyGrad0" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#D6EAF8"></stop>
+              <stop offset="100%" stop-color="#F9EBEE"></stop>
+            </linearGradient>
+          </defs>
+          <rect width="200" height="220" fill="url(#skyBurgundyGrad0)"></rect>
+          <circle cx="100" cy="88" r="54" fill="#FFFFFF" opacity="0.8"></circle>
+          <g transform="translate(36, 48)">
+            <circle cx="24" cy="24" r="9" fill="#2E2328"></circle>
+            <circle cx="52" cy="24" r="9" fill="#2E2328"></circle>
+            <circle cx="38" cy="40" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"></circle>
+            <ellipse cx="30" cy="38" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <ellipse cx="46" cy="38" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <circle cx="31" cy="37" r="2" fill="#FFFFFF"></circle>
+            <circle cx="45" cy="37" r="2" fill="#FFFFFF"></circle>
+            <ellipse cx="24" cy="44" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"></ellipse>
+            <ellipse cx="38" cy="45" rx="3" ry="2" fill="#2E2328"></ellipse>
+            <circle cx="76" cy="26" r="9" fill="#2E2328"></circle>
+            <circle cx="104" cy="26" r="9" fill="#2E2328"></circle>
+            <circle cx="90" cy="42" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"></circle>
+            <ellipse cx="82" cy="40" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <ellipse cx="98" cy="40" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <circle cx="83" cy="39" r="2" fill="#FFFFFF"></circle>
+            <circle cx="97" cy="39" r="2" fill="#FFFFFF"></circle>
+            <ellipse cx="104" cy="46" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"></ellipse>
+            <ellipse cx="90" cy="47" rx="3" ry="2" fill="#2E2328"></ellipse>
+            <path d="M64 26 C64 26 54 18 54 12 C54 8 57 6 60 6 C62 6 63 7 64 9 C65 7 66 6 68 6 C71 6 74 8 74 12 C74 18 64 26 64 26 Z" fill="#72182C"></path>
+          </g>
+          <text x="100" y="152" text-anchor="middle" fill="#72182C" font-family="Playfair Display, serif" font-size="15" font-weight="bold">Memory #1</text>
+          <text x="100" y="172" text-anchor="middle" fill="#3B7BB8" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">Sky Blue &amp; Burgundy</text>
+        </svg>
+      
+            
+          </div>
+          <div class="text-left px-0.5">
+            <h3 class="font-bold text-sm text-[#72182C] truncate">i.f.l.y</h3>
+            <p class="text-[11px] text-[#3B7BB8] font-semibold truncate mb-2.5">Bazzi</p>
+
+            <div class="w-full h-1.5 bg-[#EBF5FB] rounded-full overflow-hidden mb-2.5">
+              <div class="h-full bg-gradient-to-r from-[#5B9BD5] to-[#72182C] transition-all duration-300" style="width: 0%"></div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <button onclick="toggleSong('song-1')" class="w-8 h-8 rounded-full bg-[#72182C] text-white hover:bg-[#90223A] flex items-center justify-center shadow-sm cursor-pointer">
+                ▶
+              </button>
+              <span class="text-[10px] font-bold text-[#3B7BB8]">
+                Tap Play
+              </span>
+              <span class="text-xs">🐼</span>
+            </div>
+          </div>
+        </div><div class="rounded-2xl p-3 bg-white text-[#2C2228] border border-[#5B9BD5]/35 shadow-md transition-transform duration-300 hover:scale-[1.03] hover:rotate-0 rotate-0">
+          <div class="relative w-full aspect-[4/4.3] rounded-xl overflow-hidden mb-3 border border-[#5B9BD5]/25 bg-[#EBF5FB]">
+            
+        <svg viewBox="0 0 200 220" class="w-full h-full object-cover">
+          <defs>
+            <linearGradient id="skyBurgundyGrad1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#EBF5FB"></stop>
+              <stop offset="100%" stop-color="#F5DCE2"></stop>
+            </linearGradient>
+          </defs>
+          <rect width="200" height="220" fill="url(#skyBurgundyGrad1)"></rect>
+          <circle cx="100" cy="88" r="54" fill="#FFFFFF" opacity="0.8"></circle>
+          <g transform="translate(36, 48)">
+            <circle cx="24" cy="24" r="9" fill="#2E2328"></circle>
+            <circle cx="52" cy="24" r="9" fill="#2E2328"></circle>
+            <circle cx="38" cy="40" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"></circle>
+            <ellipse cx="30" cy="38" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <ellipse cx="46" cy="38" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <circle cx="31" cy="37" r="2" fill="#FFFFFF"></circle>
+            <circle cx="45" cy="37" r="2" fill="#FFFFFF"></circle>
+            <ellipse cx="24" cy="44" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"></ellipse>
+            <ellipse cx="38" cy="45" rx="3" ry="2" fill="#2E2328"></ellipse>
+            <circle cx="76" cy="26" r="9" fill="#2E2328"></circle>
+            <circle cx="104" cy="26" r="9" fill="#2E2328"></circle>
+            <circle cx="90" cy="42" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"></circle>
+            <ellipse cx="82" cy="40" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <ellipse cx="98" cy="40" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <circle cx="83" cy="39" r="2" fill="#FFFFFF"></circle>
+            <circle cx="97" cy="39" r="2" fill="#FFFFFF"></circle>
+            <ellipse cx="104" cy="46" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"></ellipse>
+            <ellipse cx="90" cy="47" rx="3" ry="2" fill="#2E2328"></ellipse>
+            <path d="M64 26 C64 26 54 18 54 12 C54 8 57 6 60 6 C62 6 63 7 64 9 C65 7 66 6 68 6 C71 6 74 8 74 12 C74 18 64 26 64 26 Z" fill="#72182C"></path>
+          </g>
+          <text x="100" y="152" text-anchor="middle" fill="#72182C" font-family="Playfair Display, serif" font-size="15" font-weight="bold">Memory #2</text>
+          <text x="100" y="172" text-anchor="middle" fill="#3B7BB8" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">Always With You</text>
+        </svg>
+      
+            
+          </div>
+          <div class="text-left px-0.5">
+            <h3 class="font-bold text-sm text-[#72182C] truncate">It's You</h3>
+            <p class="text-[11px] text-[#3B7BB8] font-semibold truncate mb-2.5">Ali Gatie</p>
+
+            <div class="w-full h-1.5 bg-[#EBF5FB] rounded-full overflow-hidden mb-2.5">
+              <div class="h-full bg-gradient-to-r from-[#5B9BD5] to-[#72182C] transition-all duration-300" style="width: 0%"></div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <button onclick="toggleSong('song-2')" class="w-8 h-8 rounded-full bg-[#72182C] text-white hover:bg-[#90223A] flex items-center justify-center shadow-sm cursor-pointer">
+                ▶
+              </button>
+              <span class="text-[10px] font-bold text-[#3B7BB8]">
+                Tap Play
+              </span>
+              <span class="text-xs">🐼</span>
+            </div>
+          </div>
+        </div><div class="rounded-2xl p-3 bg-white text-[#2C2228] border border-[#5B9BD5]/35 shadow-md transition-transform duration-300 hover:scale-[1.03] hover:rotate-0 rotate-2">
+          <div class="relative w-full aspect-[4/4.3] rounded-xl overflow-hidden mb-3 border border-[#5B9BD5]/25 bg-[#EBF5FB]">
+            
+        <svg viewBox="0 0 200 220" class="w-full h-full object-cover">
+          <defs>
+            <linearGradient id="skyBurgundyGrad2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#D6EAF8"></stop>
+              <stop offset="100%" stop-color="#EBF5FB"></stop>
+            </linearGradient>
+          </defs>
+          <rect width="200" height="220" fill="url(#skyBurgundyGrad2)"></rect>
+          <circle cx="100" cy="88" r="54" fill="#FFFFFF" opacity="0.8"></circle>
+          <g transform="translate(36, 48)">
+            <circle cx="24" cy="24" r="9" fill="#2E2328"></circle>
+            <circle cx="52" cy="24" r="9" fill="#2E2328"></circle>
+            <circle cx="38" cy="40" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"></circle>
+            <ellipse cx="30" cy="38" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <ellipse cx="46" cy="38" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <circle cx="31" cy="37" r="2" fill="#FFFFFF"></circle>
+            <circle cx="45" cy="37" r="2" fill="#FFFFFF"></circle>
+            <ellipse cx="24" cy="44" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"></ellipse>
+            <ellipse cx="38" cy="45" rx="3" ry="2" fill="#2E2328"></ellipse>
+            <circle cx="76" cy="26" r="9" fill="#2E2328"></circle>
+            <circle cx="104" cy="26" r="9" fill="#2E2328"></circle>
+            <circle cx="90" cy="42" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"></circle>
+            <ellipse cx="82" cy="40" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <ellipse cx="98" cy="40" rx="6" ry="5" fill="#2E2328"></ellipse>
+            <circle cx="83" cy="39" r="2" fill="#FFFFFF"></circle>
+            <circle cx="97" cy="39" r="2" fill="#FFFFFF"></circle>
+            <ellipse cx="104" cy="46" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"></ellipse>
+            <ellipse cx="90" cy="47" rx="3" ry="2" fill="#2E2328"></ellipse>
+            <path d="M64 26 C64 26 54 18 54 12 C54 8 57 6 60 6 C62 6 63 7 64 9 C65 7 66 6 68 6 C71 6 74 8 74 12 C74 18 64 26 64 26 Z" fill="#72182C"></path>
+          </g>
+          <text x="100" y="152" text-anchor="middle" fill="#72182C" font-family="Playfair Display, serif" font-size="15" font-weight="bold">Memory #3</text>
+          <text x="100" y="172" text-anchor="middle" fill="#3B7BB8" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">Forever &amp; Always</text>
+        </svg>
+      
+            
+          </div>
+          <div class="text-left px-0.5">
+            <h3 class="font-bold text-sm text-[#72182C] truncate">I Love You 3000</h3>
+            <p class="text-[11px] text-[#3B7BB8] font-semibold truncate mb-2.5">Stephanie Poetri</p>
+
+            <div class="w-full h-1.5 bg-[#EBF5FB] rounded-full overflow-hidden mb-2.5">
+              <div class="h-full bg-gradient-to-r from-[#5B9BD5] to-[#72182C] transition-all duration-300" style="width: 0%"></div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <button onclick="toggleSong('song-3')" class="w-8 h-8 rounded-full bg-[#72182C] text-white hover:bg-[#90223A] flex items-center justify-center shadow-sm cursor-pointer">
+                ▶
+              </button>
+              <span class="text-[10px] font-bold text-[#3B7BB8]">
+                Tap Play
+              </span>
+              <span class="text-xs">🐼</span>
+            </div>
+          </div>
+        </div></div>
+
+      <!-- SECONDARY COMPACT SECTION: LAGU LAINNYA -->
+      <div class="bg-[#EBF5FB]/85 border border-[#5B9BD5]/35 rounded-2xl p-4 text-left mb-6">
+        <div class="flex items-center justify-between mb-2.5 px-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#72182C] flex items-center gap-1.5">
+            <span>☁️</span> Lagu Lainnya
+          </span>
+          <span class="text-[11px] text-[#3B7BB8] font-medium">Tap untuk putar</span>
+        </div>
+        <div id="extraSongsList" class="space-y-2"><div class="flex items-center justify-between gap-3 p-2.5 rounded-xl border transition cursor-pointer bg-white border-[#5B9BD5]/25 hover:border-[#72182C]">
+          <div class="flex items-center gap-3 min-w-0">
+            <button class="w-8 h-8 rounded-full shrink-0 flex items-center justify-center text-xs font-bold bg-[#EBF5FB] text-[#3B7BB8] border border-[#5B9BD5]/40">
+              ▶
+            </button>
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-bold text-[#72182C] truncate">Señorita</div>
+              <div class="text-[11px] text-[#3B7BB8] truncate">Shawn Mendes &amp; Camila Cabello</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="text-[11px] text-[#5C6B7A]">Play</span>
+          </div>
+        </div><div class="flex items-center justify-between gap-3 p-2.5 rounded-xl border transition cursor-pointer bg-white border-[#5B9BD5]/25 hover:border-[#72182C]">
+          <div class="flex items-center gap-3 min-w-0">
+            <button class="w-8 h-8 rounded-full shrink-0 flex items-center justify-center text-xs font-bold bg-[#EBF5FB] text-[#3B7BB8] border border-[#5B9BD5]/40">
+              ▶
+            </button>
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-bold text-[#72182C] truncate">Our Summer</div>
+              <div class="text-[11px] text-[#3B7BB8] truncate">TOMORROW X TOGETHER (TXT)</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="text-[11px] text-[#5C6B7A]">Play</span>
+          </div>
+        </div></div>
+      </div>
+
+      <button onclick="stopAllAudio(); goToScreen(0)" class="btn-skyblue px-7 py-3 rounded-full text-sm cursor-pointer">
+        Back to Start
+      </button>
+    </section>
+
+  </main>
+
+  <!-- ==================== FLOATING CUSTOMIZE / EDIT BUTTON ==================== -->
+  
+
+  <!-- ==================== CUSTOMIZE / EDIT MODAL ==================== -->
+  <div id="editModal" class="fixed inset-0 z-50 items-center justify-center bg-[#2C2228]/60 backdrop-blur-sm p-4 hidden">
+    <div class="sky-card w-full max-w-2xl max-h-[90vh] rounded-3xl flex flex-col overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-[#5B9BD5]/25 bg-[#EBF5FB]">
+        <div>
+          <h3 class="font-serif-romance text-xl font-bold text-[#72182C]">Kustomisasi Website Kalian 🐼☁️🍷</h3>
+          <p class="text-xs text-[#3B7BB8]">Edit ucapan, foto berdua, audio MP3, lalu download file siap kirim!</p>
+        </div>
+        <button onclick="closeEditModal()" class="w-8 h-8 rounded-full bg-white text-[#72182C] hover:bg-[#F9EBEE] border border-[#5B9BD5]/30 flex items-center justify-center font-bold cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 overflow-y-auto space-y-6 text-left text-sm">
+        <!-- 1. Welcome & Optional Custom Panda Sticker -->
+        <div>
+          <label class="block font-bold text-[#72182C] mb-2">1. Halaman Pembuka &amp; Stiker Panda</label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-2.5">
+            <div>
+              <span class="text-[11px] text-[#5C6B7A]">Judul Utama</span>
+              <input id="editWelcomeTitle" type="text" class="w-full rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] font-semibold focus:outline-none focus:border-[#72182C]">
+            </div>
+            <div>
+              <span class="text-[11px] text-[#5C6B7A]">Subjudul Ucapan</span>
+              <input id="editWelcomeSubtitle" type="text" class="w-full rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] font-semibold focus:outline-none focus:border-[#72182C]">
+            </div>
+          </div>
+          <div class="mb-2.5">
+            <span class="text-[11px] text-[#5C6B7A]">Deskripsi Singkat</span>
+            <input id="editWelcomeDesc" type="text" class="w-full rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]">
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-[#EBF5FB] border border-[#5B9BD5]/35">
+            <span class="text-xs text-[#2C2228] font-medium">Opsional: Upload Stiker Panda PNG/JPG sendiri</span>
+            <div class="flex items-center gap-2">
+              <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1.5 px-3">
+                🐼 Pilih Gambar Panda
+                <input type="file" accept="image/*" class="hidden" onchange="handleCustomPandaUpload(event)">
+              </label>
+              <button id="clearCustomPandaBtn" onclick="clearCustomPanda()" class="hidden text-[11px] text-[#72182C] underline cursor-pointer">
+                Hapus
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Wishes -->
+        <div>
+          <label class="block font-bold text-[#72182C] mb-2">2. Isi "My wish for Us" (5 Harapan)</label>
+          <div id="editWishesInputs" class="space-y-2">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-[#72182C] w-6">#1</span>
+            <input type="text" data-wish-idx="0" value="Aku harap perasaan kita tetap sama hangatnya dan makin sayang satu sama lain setiap harinya." class="edit-wish-field flex-1 rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]">
+          </div>
+        
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-[#72182C] w-6">#2</span>
+            <input type="text" data-wish-idx="1" value="Aku harap hubungan kita selalu dikelilingi hal-hal baik dan dijauhkan dari segala yang buruk." class="edit-wish-field flex-1 rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]">
+          </div>
+        
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-[#72182C] w-6">#3</span>
+            <input type="text" data-wish-idx="2" value="Aku harap kita selalu punya waktu buat cerita hal random apa pun, sekecil apa pun itu." class="edit-wish-field flex-1 rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]">
+          </div>
+        
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-[#72182C] w-6">#4</span>
+            <input type="text" data-wish-idx="3" value="Aku harap kamu makin sabar sama aku yang masih terus belajar jadi versi terbaik buat kamu." class="edit-wish-field flex-1 rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]">
+          </div>
+        
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-[#72182C] w-6">#5</span>
+            <input type="text" data-wish-idx="4" value="Aku harap semua mimpi dan rencana yang pernah kita bicarain dan doain itu bisa terwujud satu per satu." class="edit-wish-field flex-1 rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]">
+          </div>
+        </div>
+        </div>
+
+        <!-- 3. Love Letter -->
+        <div>
+          <label class="block font-bold text-[#72182C] mb-2">3. Isi Surat Ucapan &amp; Nama Pengirim</label>
+          <textarea id="editLetterInput" rows="7" class="w-full rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 p-3.5 text-[#2C2228] text-sm leading-relaxed focus:outline-none focus:border-[#72182C]"></textarea>
+        </div>
+
+        <!-- 4. Photos & Audio MP3 -->
+        <div>
+          <label class="block font-bold text-[#72182C] mb-1.5">4. Foto Kenangan (3 Kartu Utama) &amp; Lagu MP3 (Semua 5 Lagu)</label>
+          <p class="text-xs text-[#5C6B7A] mb-3">
+            Kamu bisa ganti judul/penyanyi, upload foto berdua untuk 3 Polaroid utama, dan unggah file MP3 asli (jika belum upload MP3, otomatis memutar melodi kotak musik).
+          </p>
+          <div id="editMediaInputs" class="space-y-2.5">
+          <div class="p-3 rounded-2xl bg-[#F4F9FD] border border-[#5B9BD5]/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-[#72182C]">
+                1. Kartu Polaroid Utama
+              </span>
+              <div class="flex items-center gap-2">
+                
+                  <label class="text-[11px] font-semibold text-[#72182C] cursor-pointer bg-white hover:bg-[#F9EBEE] border border-[#72182C]/30 rounded-lg py-1 px-2.5">
+                    📷 Upload Foto
+                    <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 'song-1')">
+                  </label>
+                
+                <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1 px-2.5">
+                  🎵 Upload MP3
+                  <input type="file" accept="audio/*" class="hidden" onchange="handleAudioUpload(event, 'song-1')">
+                </label>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" data-song-title="song-1" value="i.f.l.y" placeholder="Judul Lagu" class="edit-song-title rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#72182C] font-semibold focus:outline-none focus:border-[#72182C]">
+              <input type="text" data-song-artist="song-1" value="Bazzi" placeholder="Penyanyi" class="edit-song-artist rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#3B7BB8] focus:outline-none focus:border-[#72182C]">
+            </div>
+          </div>
+        
+          <div class="p-3 rounded-2xl bg-[#F4F9FD] border border-[#5B9BD5]/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-[#72182C]">
+                2. Kartu Polaroid Utama
+              </span>
+              <div class="flex items-center gap-2">
+                
+                  <label class="text-[11px] font-semibold text-[#72182C] cursor-pointer bg-white hover:bg-[#F9EBEE] border border-[#72182C]/30 rounded-lg py-1 px-2.5">
+                    📷 Upload Foto
+                    <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 'song-2')">
+                  </label>
+                
+                <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1 px-2.5">
+                  🎵 Upload MP3
+                  <input type="file" accept="audio/*" class="hidden" onchange="handleAudioUpload(event, 'song-2')">
+                </label>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" data-song-title="song-2" value="It's You" placeholder="Judul Lagu" class="edit-song-title rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#72182C] font-semibold focus:outline-none focus:border-[#72182C]">
+              <input type="text" data-song-artist="song-2" value="Ali Gatie" placeholder="Penyanyi" class="edit-song-artist rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#3B7BB8] focus:outline-none focus:border-[#72182C]">
+            </div>
+          </div>
+        
+          <div class="p-3 rounded-2xl bg-[#F4F9FD] border border-[#5B9BD5]/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-[#72182C]">
+                3. Kartu Polaroid Utama
+              </span>
+              <div class="flex items-center gap-2">
+                
+                  <label class="text-[11px] font-semibold text-[#72182C] cursor-pointer bg-white hover:bg-[#F9EBEE] border border-[#72182C]/30 rounded-lg py-1 px-2.5">
+                    📷 Upload Foto
+                    <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 'song-3')">
+                  </label>
+                
+                <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1 px-2.5">
+                  🎵 Upload MP3
+                  <input type="file" accept="audio/*" class="hidden" onchange="handleAudioUpload(event, 'song-3')">
+                </label>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" data-song-title="song-3" value="I Love You 3000" placeholder="Judul Lagu" class="edit-song-title rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#72182C] font-semibold focus:outline-none focus:border-[#72182C]">
+              <input type="text" data-song-artist="song-3" value="Stephanie Poetri" placeholder="Penyanyi" class="edit-song-artist rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#3B7BB8] focus:outline-none focus:border-[#72182C]">
+            </div>
+          </div>
+        
+          <div class="p-3 rounded-2xl bg-[#F4F9FD] border border-[#5B9BD5]/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-[#72182C]">
+                4. Lagu Lainnya
+              </span>
+              <div class="flex items-center gap-2">
+                
+                <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1 px-2.5">
+                  🎵 Upload MP3
+                  <input type="file" accept="audio/*" class="hidden" onchange="handleAudioUpload(event, 'song-4')">
+                </label>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" data-song-title="song-4" value="Señorita" placeholder="Judul Lagu" class="edit-song-title rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#72182C] font-semibold focus:outline-none focus:border-[#72182C]">
+              <input type="text" data-song-artist="song-4" value="Shawn Mendes &amp; Camila Cabello" placeholder="Penyanyi" class="edit-song-artist rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#3B7BB8] focus:outline-none focus:border-[#72182C]">
+            </div>
+          </div>
+        
+          <div class="p-3 rounded-2xl bg-[#F4F9FD] border border-[#5B9BD5]/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-[#72182C]">
+                5. Lagu Lainnya
+              </span>
+              <div class="flex items-center gap-2">
+                
+                <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1 px-2.5">
+                  🎵 Upload MP3
+                  <input type="file" accept="audio/*" class="hidden" onchange="handleAudioUpload(event, 'song-5')">
+                </label>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" data-song-title="song-5" value="Our Summer" placeholder="Judul Lagu" class="edit-song-title rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#72182C] font-semibold focus:outline-none focus:border-[#72182C]">
+              <input type="text" data-song-artist="song-5" value="TOMORROW X TOGETHER (TXT)" placeholder="Penyanyi" class="edit-song-artist rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#3B7BB8] focus:outline-none focus:border-[#72182C]">
+            </div>
+          </div>
+        </div>
+        </div>
+
+        <!-- 5. Final Export Option -->
+        <div class="p-3.5 rounded-2xl bg-[#F9EBEE] border border-[#72182C]/25">
+          <label class="flex items-center gap-2.5 cursor-pointer select-none">
+            <input id="hideEditOnExport" type="checkbox" checked="" class="w-4 h-4 accent-[#72182C] rounded cursor-pointer">
+            <span class="text-xs font-bold text-[#72182C]">
+              Sembunyikan tombol "Edit &amp; Simpan" di file HTML hasil download (biar rapi &amp; aman pas dikirim ke pacar / di-upload ke GitHub)
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 border-t border-[#5B9BD5]/25 bg-[#EBF5FB] flex flex-wrap items-center justify-between gap-3">
+        <button onclick="resetToDefault()" class="text-xs text-[#5C6B7A] hover:text-[#72182C] underline cursor-pointer">
+          Reset Default
+        </button>
+        <div class="flex items-center gap-2.5">
+          <button onclick="saveCustomizations()" class="px-5 py-2.5 rounded-full bg-white hover:bg-[#F9EBEE] text-[#72182C] border border-[#72182C]/25 text-xs font-bold cursor-pointer">
+            Simpan Perubahan
+          </button>
+          <button onclick="downloadStandaloneHTML()" class="btn-burgundy px-5 py-2.5 rounded-full text-xs cursor-pointer">
+            Download File HTML (index.html) ⬇️
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-[#72182C] text-white text-xs font-semibold shadow-xl">Perubahan berhasil disimpan! 🐼☁️🍷</div>
+
+  <script>
+    // ==================== DEFAULT SKY BLUE x BURGUNDY DATA ====================
+    const DEFAULT_DATA = {
+      welcomeTitle: "Helloo",
+      welcomeSubtitle: "Happy Monthsary, sayang!",
+      welcomeDesc: "Aku bikin sesuatu yang spesial buat kamu. Mainin mini-game kecil ini dulu ya buat buka kejutannya 🐼☁️🍷",
+      customPandaSticker: "",
+      wishes: [
+        "I wish perasaan kita tetap sama hangatnya dan makin sayang satu sama lain setiap harinya.",
+        "I wish hubungan kita selalu dikelilingi hal-hal baik dan dijauhkan dari segala yang buruk.",
+        "I wish kita selalu punya waktu buat cerita hal random apa pun, sekecil apa pun itu.",
+        "I wish kamu makin sabar sama aku yang masih terus belajar jadi versi terbaik buat kamu.",
+        "I wish semua mimpi dan rencana yang pernah kita obrolin bareng bisa terwujud satu per satu."
+      ],
+      letter: `Happy monthsary, sayang! 🐼☁️🍷
+
+Makasih banyak ya udah mau nge-treat aku sebaik ini, makasih udah selalu mau dengerin semua keluh kesah aku dan cerita-cerita random aku setiap hari. Aku juga bersyukur banget selama ini kamu selalu sabar sama aku. Thank you, sayang, and I'm sorry if I'm still not perfect—sorry for the times I overthink or get moody. Aku masih terus belajar buat jadi pasangan yang lebih baik untuk kamu.
+
+Di hari spesial kita ini, aku berharap hubungan kita makin kuat, makin saling ngerti, dan semua mimpi kita berdua bisa terwujud pelan-pelan. Aku juga mau bilang kalau kamu nggak pernah sendirian—aku selalu di sini buat jadi tempat kamu pulang.
+
+With all my heart,
+Your Panda 🍷`,
+      songs: [
+        {
+          id: "song-1",
+          featured: true,
+          title: "i.f.l.y",
+          artist: "Bazzi",
+          tilt: "-rotate-2",
+          photo: "",
+          customAudio: "",
+          notes: [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.00, 783.99],
+          tempo: 420
+        },
+        {
+          id: "song-2",
+          featured: true,
+          title: "It's You",
+          artist: "Ali Gatie",
+          tilt: "rotate-0",
+          photo: "",
+          customAudio: "",
+          notes: [440.00, 523.25, 659.25, 587.33, 523.25, 493.88, 523.25, 392.00],
+          tempo: 480
+        },
+        {
+          id: "song-3",
+          featured: true,
+          title: "I Love You 3000",
+          artist: "Stephanie Poetri",
+          tilt: "rotate-2",
+          photo: "",
+          customAudio: "",
+          notes: [587.33, 659.25, 739.99, 880.00, 739.99, 659.25, 587.33, 659.25],
+          tempo: 440
+        },
+        {
+          id: "song-4",
+          featured: false,
+          title: "Señorita",
+          artist: "Shawn Mendes & Camila Cabello",
+          photo: "",
+          customAudio: "",
+          notes: [440.00, 493.88, 523.25, 587.33, 659.25, 587.33, 523.25, 493.88],
+          tempo: 360
+        },
+        {
+          id: "song-5",
+          featured: false,
+          title: "Our Summer",
+          artist: "TOMORROW X TOGETHER (TXT)",
+          photo: "",
+          customAudio: "",
+          notes: [523.25, 587.33, 659.25, 783.99, 880.00, 783.99, 659.25, 587.33],
+          tempo: 380
+        }
+      ]
+    };
+
+    let appData = JSON.parse(JSON.stringify(window.__SAVED_STATE__ || DEFAULT_DATA));
+    try {
+      const local = localStorage.getItem("monthversary_skyburgundy_v1");
+      if (local && !window.__SAVED_STATE__) {
+        appData = JSON.parse(local);
+      }
+    } catch (e) {
+      console.warn("Storage unavailable", e);
+    }
+
+    // ==================== HIGH-DPI CHIBI KAWAII PANDA CANVAS RENDERER (SKY BLUE x BURGUNDY) ====================
+    function setupHighDPICanvas(canvas, logicalW, logicalH) {
+      if (!canvas) return null;
+      const dpr = Math.min(window.devicePixelRatio || 1, 3);
+      canvas.width = logicalW * dpr;
+      canvas.height = logicalH * dpr;
+      const ctx = canvas.getContext("2d");
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, logicalW, logicalH);
+      return ctx;
+    }
+
+    function drawSoftBlush(ctx, x, y, rx, ry) {
+      const grad = ctx.createRadialGradient(x, y, 1, x, y, rx);
+      grad.addColorStop(0, "rgba(218, 112, 134, 0.72)");
+      grad.addColorStop(1, "rgba(218, 112, 134, 0)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawSparkleEye(ctx, x, y, r, lookOffsetX = 0) {
+      ctx.fillStyle = "#261B20";
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Sky Blue iris reflection at bottom
+      ctx.fillStyle = "#5B9BD5";
+      ctx.beginPath();
+      ctx.arc(x + lookOffsetX, y + r * 0.36, r * 0.54, 0, Math.PI, false);
+      ctx.fill();
+
+      // Big upper catchlight
+      ctx.fillStyle = "#FFFFFF";
+      ctx.beginPath();
+      ctx.arc(x - r * 0.28 + lookOffsetX, y - r * 0.28, r * 0.36, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Tiny secondary sparkle
+      ctx.beginPath();
+      ctx.arc(x + r * 0.32 + lookOffsetX, y + r * 0.22, r * 0.16, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawMiniHeart(ctx, cx, cy, size, color) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(0, size * 0.35);
+      ctx.bezierCurveTo(-size * 0.65, -size * 0.2, -size * 0.35, -size * 0.72, 0, -size * 0.32);
+      ctx.bezierCurveTo(size * 0.35, -size * 0.72, size * 0.65, -size * 0.2, 0, size * 0.35);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawMiniCloud(ctx, cx, cy, scale, color = "#FFFFFF") {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(-12, 4, 10, 0, Math.PI * 2);
+      ctx.arc(0, -2, 13, 0, Math.PI * 2);
+      ctx.arc(13, 4, 10, 0, Math.PI * 2);
+      ctx.fillRect(-12, 4, 25, 10);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawBurgundyBow(ctx, cx, cy, scale = 1) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+      ctx.fillStyle = "#8C1D35";
+      ctx.strokeStyle = "#4E0E1D";
+      ctx.lineWidth = 1.6;
+      // Left loop
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.quadraticCurveTo(-14, -10, -14, 0);
+      ctx.quadraticCurveTo(-14, 10, 0, 0);
+      ctx.fill();
+      ctx.stroke();
+      // Right loop
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.quadraticCurveTo(14, -10, 14, 0);
+      ctx.quadraticCurveTo(14, 10, 0, 0);
+      ctx.fill();
+      ctx.stroke();
+      // Center knot
+      ctx.beginPath();
+      ctx.arc(0, 0, 3.8, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // 1. Welcome Chibi Panda Wearing Sky Blue Scarf & Holding Burgundy Heart
+    function renderWelcomePanda() {
+      const wrapper = document.getElementById("welcomePandaWrapper");
+      if (appData.customPandaSticker) {
+        wrapper.innerHTML = `<img src="${appData.customPandaSticker}" alt="Panda" class="w-40 h-40 object-contain rounded-3xl drop-shadow-md"/>`;
+        return;
+      }
+      if (!document.getElementById("canvasPandaWelcome")) {
+        wrapper.innerHTML = `<canvas id="canvasPandaWelcome" class="w-full h-full"></canvas>`;
+      }
+      const canvas = document.getElementById("canvasPandaWelcome");
+      const ctx = setupHighDPICanvas(canvas, 220, 220);
+      if (!ctx) return;
+
+      // Soft sky blue halo behind panda
+      const halo = ctx.createRadialGradient(110, 114, 18, 110, 114, 92);
+      halo.addColorStop(0, "#D6EAF8");
+      halo.addColorStop(0.75, "#EBF5FB");
+      halo.addColorStop(1, "rgba(235, 245, 251, 0)");
+      ctx.fillStyle = halo;
+      ctx.beginPath();
+      ctx.arc(110, 114, 92, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Floating burgundy hearts & little sky clouds around
+      drawMiniHeart(ctx, 35, 64, 16, "#8C1D35");
+      drawMiniHeart(ctx, 185, 68, 14, "#A62642");
+      drawMiniCloud(ctx, 174, 146, 0.72, "#FFFFFF");
+      drawMiniCloud(ctx, 44, 144, 0.62, "#FFFFFF");
+
+      // Ground shadow
+      ctx.fillStyle = "rgba(59, 123, 184, 0.16)";
+      ctx.beginPath();
+      ctx.ellipse(110, 198, 48, 9, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Round Fluffy Ears
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.arc(63, 62, 20, 0, Math.PI * 2);
+      ctx.arc(157, 62, 20, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Inner Ear Tone
+      ctx.fillStyle = "#5B4850";
+      ctx.beginPath();
+      ctx.arc(64, 64, 9, 0, Math.PI * 2);
+      ctx.arc(156, 64, 9, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Cute Burgundy Bow on Right Ear
+      ctx.save();
+      ctx.translate(148, 46);
+      ctx.rotate(0.45);
+      drawBurgundyBow(ctx, 0, 0, 1.05);
+      ctx.restore();
+
+      // Chubby Sitting Body
+      const bodyGrad = ctx.createLinearGradient(0, 130, 0, 196);
+      bodyGrad.addColorStop(0, "#FFFFFF");
+      bodyGrad.addColorStop(1, "#F2F7FC");
+      ctx.fillStyle = bodyGrad;
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.6;
+      ctx.beginPath();
+      ctx.ellipse(110, 162, 46, 36, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Cozy Sky Blue Scarf around Neck
+      ctx.fillStyle = "#5B9BD5";
+      ctx.strokeStyle = "#2F5F8F";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(74, 134, 72, 13, 6.5);
+      ctx.fill();
+      ctx.stroke();
+      // Scarf tail
+      ctx.beginPath();
+      ctx.roundRect(126, 142, 13, 22, 5);
+      ctx.fill();
+      ctx.stroke();
+
+      // Cute Chubby Feet
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(80, 190, 16, 11, -0.15, 0, Math.PI * 2);
+      ctx.ellipse(140, 190, 16, 11, 0.15, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#E6A8B6";
+      ctx.beginPath();
+      ctx.ellipse(80, 191, 7, 4.5, -0.15, 0, Math.PI * 2);
+      ctx.ellipse(140, 191, 7, 4.5, 0.15, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Big Mochi Chubby Head
+      const headGrad = ctx.createRadialGradient(110, 88, 12, 110, 98, 66);
+      headGrad.addColorStop(0, "#FFFFFF");
+      headGrad.addColorStop(1, "#F6FAFE");
+      ctx.fillStyle = headGrad;
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.8;
+      ctx.beginPath();
+      ctx.ellipse(110, 98, 60, 49, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Soft Tilted Eye Patches
+      ctx.fillStyle = "#2E2328";
+      ctx.save();
+      ctx.translate(85, 96);
+      ctx.rotate(-0.24);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 15.5, 12.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+
+      ctx.save();
+      ctx.translate(135, 96);
+      ctx.rotate(0.24);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 15.5, 12.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+
+      // Big Kawaii Sparkling Eyes (with Sky Blue Iris Reflection)
+      drawSparkleEye(ctx, 87, 95, 7.2, 0.5);
+      drawSparkleEye(ctx, 133, 95, 7.2, -0.5);
+
+      // Soft Rosy Cheeks
+      drawSoftBlush(ctx, 71, 111, 11, 6);
+      drawSoftBlush(ctx, 149, 111, 11, 6);
+
+      // Tiny Button Nose & Happy Smile
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(110, 108, 5.5, 3.8, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.strokeStyle = "#2E2328";
+      ctx.lineWidth = 2.4;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(102, 115);
+      ctx.quadraticCurveTo(106, 120, 110, 115);
+      ctx.quadraticCurveTo(114, 120, 118, 115);
+      ctx.stroke();
+
+      // Rich Burgundy Heart Held by Paws
+      ctx.save();
+      ctx.translate(110, 164);
+      const heartGrad = ctx.createLinearGradient(0, -18, 0, 22);
+      heartGrad.addColorStop(0, "#9E243F");
+      heartGrad.addColorStop(1, "#691427");
+      ctx.fillStyle = heartGrad;
+      ctx.strokeStyle = "#FFFFFF";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, 22);
+      ctx.bezierCurveTo(-28, 3, -24, -18, -10, -18);
+      ctx.bezierCurveTo(-3, -18, 0, -12, 0, -9);
+      ctx.bezierCurveTo(0, -12, 3, -18, 10, -18);
+      ctx.bezierCurveTo(24, -18, 28, 3, 0, 22);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+
+      // Chubby Paws Hugging the Burgundy Heart
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(85, 160, 12, 9.5, -0.35, 0, Math.PI * 2);
+      ctx.ellipse(135, 160, 12, 9.5, 0.35, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // 2. Peeking Chibi Panda Above Password Box
+    function renderPeekingPanda() {
+      const ctx = setupHighDPICanvas(document.getElementById("canvasPandaPeeking"), 200, 130);
+      if (!ctx) return;
+
+      drawMiniHeart(ctx, 152, 34, 14, "#8C1D35");
+      drawMiniCloud(ctx, 42, 32, 0.65, "#FFFFFF");
+
+      // Ears
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.arc(54, 42, 18, 0, Math.PI * 2);
+      ctx.arc(146, 42, 18, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Peeking Mochi Head
+      ctx.fillStyle = "#FFFFFF";
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.8;
+      ctx.beginPath();
+      ctx.ellipse(100, 88, 56, 46, 0, Math.PI, Math.PI * 2);
+      ctx.lineTo(156, 122);
+      ctx.lineTo(44, 122);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Eye Patches & Sparkling Eyes
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(76, 82, 14, 11.5, -0.2, 0, Math.PI * 2);
+      ctx.ellipse(124, 82, 14, 11.5, 0.2, 0, Math.PI * 2);
+      ctx.fill();
+
+      drawSparkleEye(ctx, 78, 81, 6.5, 0.4);
+      drawSparkleEye(ctx, 122, 81, 6.5, -0.4);
+
+      drawSoftBlush(ctx, 61, 97, 10, 5);
+      drawSoftBlush(ctx, 139, 97, 10, 5);
+
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(100, 95, 5, 3.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Cute Paws Resting on Card Edge
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(62, 119, 15, 9, 0, 0, Math.PI * 2);
+      ctx.ellipse(138, 119, 15, 9, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // 3. Sleeping Chibi Panda on Love Letter Corner
+    function renderSleepingPanda() {
+      const ctx = setupHighDPICanvas(document.getElementById("canvasPandaSleeping"), 130, 85);
+      if (!ctx) return;
+
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.arc(36, 30, 10, 0, Math.PI * 2);
+      ctx.arc(82, 30, 10, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.ellipse(59, 54, 34, 23, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Closed Peaceful Sleeping Eyes
+      ctx.strokeStyle = "#2E2328";
+      ctx.lineWidth = 2.4;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.arc(46, 50, 6, 0.15 * Math.PI, 0.85 * Math.PI);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(72, 50, 6, 0.15 * Math.PI, 0.85 * Math.PI);
+      ctx.stroke();
+
+      drawSoftBlush(ctx, 35, 57, 6, 3.5);
+      drawSoftBlush(ctx, 83, 57, 6, 3.5);
+
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(59, 58, 3.5, 2.3, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Floating Burgundy & Sky Blue "zZ"
+      ctx.fillStyle = "#72182C";
+      ctx.font = "bold 12px Quicksand, sans-serif";
+      ctx.fillText("zZ", 95, 28);
+    }
+
+    // 4. Cuddling Panda Couple (One Sky Blue Bow, One Burgundy Bow)
+    function renderCouplePandas() {
+      const ctx = setupHighDPICanvas(document.getElementById("canvasPandaCouple"), 200, 120);
+      if (!ctx) return;
+
+      drawMiniHeart(ctx, 100, 26, 20, "#72182C");
+      drawMiniHeart(ctx, 42, 34, 11, "#5B9BD5");
+      drawMiniHeart(ctx, 158, 34, 11, "#90223A");
+
+      // Left Panda (Sky Blue Lover)
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.arc(48, 44, 12, 0, Math.PI * 2);
+      ctx.arc(88, 44, 12, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.ellipse(68, 70, 32, 27, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      drawSparkleEye(ctx, 56, 68, 5, 0.5);
+      drawSparkleEye(ctx, 80, 68, 5, 0.5);
+      drawSoftBlush(ctx, 47, 77, 6.5, 3.5);
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(68, 76, 3.5, 2.2, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Sky blue bowtie
+      ctx.fillStyle = "#5B9BD5";
+      ctx.beginPath();
+      ctx.arc(68, 95, 4, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Right Panda (Burgundy Lover)
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.arc(112, 46, 12, 0, Math.PI * 2);
+      ctx.arc(152, 46, 12, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.save();
+      ctx.translate(148, 36);
+      ctx.rotate(0.4);
+      drawBurgundyBow(ctx, 0, 0, 0.72);
+      ctx.restore();
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.ellipse(132, 72, 32, 27, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      drawSparkleEye(ctx, 120, 70, 5, -0.5);
+      drawSparkleEye(ctx, 144, 70, 5, -0.5);
+      drawSoftBlush(ctx, 153, 79, 6.5, 3.5);
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(132, 78, 3.5, 2.2, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function renderAllPandaCanvases() {
+      renderWelcomePanda();
+      renderPeekingPanda();
+      renderSleepingPanda();
+      renderCouplePandas();
+    }
+
+    // ==================== NAVIGATION ====================
+    let currentScreen = 0;
+    function goToScreen(index) {
+      document.querySelectorAll(".screen").forEach((el, idx) => {
+        el.classList.toggle("active", idx === index);
+      });
+      document.querySelectorAll(".step-dot").forEach((dot, idx) => {
+        if (idx === index) {
+          dot.className = "step-dot w-6 h-2.5 rounded-full bg-[#72182C] transition-all duration-300";
+        } else if (idx < index) {
+          dot.className = "step-dot w-2.5 h-2.5 rounded-full bg-[#5B9BD5] transition-all duration-300";
+        } else {
+          dot.className = "step-dot w-2 h-2 rounded-full bg-[#5B9BD5]/35 transition-all duration-300";
+        }
+      });
+      currentScreen = index;
+      renderAllPandaCanvases();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // ==================== MINI-GAME: HTML5 CANVAS CATCH THE LOVE & CLOUDS ====================
+    let catcherX = 50;
+    let catchScore = 0;
+    const TARGET_CATCH_SCORE = 8;
+    let catchGameActive = false;
+    let spawnTimer = null;
+    let gameLoopRaf = null;
+    let fallingItems = [];
+    let catchPopups = [];
+
+    function startMiniGame() {
+      goToScreen(1);
+      setTimeout(initCatchGame, 50);
+    }
+
+    function initCatchGame() {
+      stopCatchGame();
+      catchScore = 0;
+      catcherX = 50;
+      fallingItems = [];
+      catchPopups = [];
+      catchGameActive = true;
+
+      document.getElementById("catchWinOverlay").classList.add("hidden");
+      updateCatchUI();
+
+      spawnTimer = setInterval(() => {
+        if (!catchGameActive) return;
+        spawnFallingItem();
+      }, 680);
+
+      spawnFallingItem();
+      gameLoopRaf = requestAnimationFrame(updateCatchGameLoop);
+    }
+
+    function stopCatchGame() {
+      catchGameActive = false;
+      if (spawnTimer) clearInterval(spawnTimer);
+      if (gameLoopRaf) cancelAnimationFrame(gameLoopRaf);
+    }
+
+    function spawnFallingItem() {
+      const types = ["burgundyHeart", "skyHeart", "cloud"];
+      const type = types[Math.floor(Math.random() * types.length)];
+      fallingItems.push({
+        type,
+        xPct: 14 + Math.random() * 72,
+        y: -24,
+        speed: 2.1 + Math.random() * 1.2,
+        wobble: Math.random() * Math.PI * 2
+      });
+    }
+
+    function drawBasketPandaOnGameCanvas(ctx, cx, bottomY) {
+      ctx.save();
+      ctx.translate(cx, bottomY);
+
+      // Ears
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.arc(-22, -68, 10, 0, Math.PI * 2);
+      ctx.arc(22, -68, 10, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Head peeking over basket
+      ctx.fillStyle = "#FFFFFF";
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.ellipse(0, -56, 28, 22, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Eye patches & sparkle eyes
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(-12, -57, 7.5, 6, -0.2, 0, Math.PI * 2);
+      ctx.ellipse(12, -57, 7.5, 6, 0.2, 0, Math.PI * 2);
+      ctx.fill();
+
+      drawSparkleEye(ctx, -11, -57, 3.3, 0);
+      drawSparkleEye(ctx, 11, -57, 3.3, 0);
+      drawSoftBlush(ctx, -19, -50, 5, 2.8);
+      drawSoftBlush(ctx, 19, -50, 5, 2.8);
+
+      // Burgundy Basket Body
+      ctx.fillStyle = "#72182C";
+      ctx.strokeStyle = "#3B2D33";
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.moveTo(-38, -38);
+      ctx.lineTo(38, -38);
+      ctx.lineTo(30, -4);
+      ctx.quadraticCurveTo(28, 0, 22, 0);
+      ctx.lineTo(-22, 0);
+      ctx.quadraticCurveTo(-28, 0, -30, -4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Sky Blue Basket Rim
+      ctx.fillStyle = "#5B9BD5";
+      ctx.beginPath();
+      ctx.roundRect(-42, -43, 84, 9, 4.5);
+      ctx.fill();
+      ctx.stroke();
+
+      // Paws on Rim
+      ctx.fillStyle = "#2E2328";
+      ctx.beginPath();
+      ctx.ellipse(-25, -39, 7.5, 5, 0, 0, Math.PI * 2);
+      ctx.ellipse(25, -39, 7.5, 5, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    function updateCatchGameLoop() {
+      if (!catchGameActive) return;
+      const arena = document.getElementById("catchArena");
+      const canvas = document.getElementById("catchGameCanvas");
+      const w = arena.clientWidth || 380;
+      const h = arena.clientHeight || 300;
+      const ctx = setupHighDPICanvas(canvas, w, h);
+      if (!ctx) return;
+
+      // Soft bottom cloud hill
+      ctx.fillStyle = "rgba(255, 255, 255, 0.72)";
+      ctx.beginPath();
+      ctx.moveTo(0, h - 22);
+      ctx.quadraticCurveTo(w * 0.25, h - 46, w * 0.55, h - 28);
+      ctx.quadraticCurveTo(w * 0.8, h - 14, w, h - 32);
+      ctx.lineTo(w, h);
+      ctx.lineTo(0, h);
+      ctx.closePath();
+      ctx.fill();
+
+      const basketPxX = (catcherX / 100) * w;
+      const catchZoneY = h - 46;
+
+      // Update & Draw Falling Items
+      for (let i = fallingItems.length - 1; i >= 0; i--) {
+        const item = fallingItems[i];
+        item.y += item.speed;
+        item.wobble += 0.06;
+        const itemPxX = (item.xPct / 100) * w + Math.sin(item.wobble) * 5;
+
+        if (item.type === "burgundyHeart") {
+          drawMiniHeart(ctx, itemPxX, item.y, 26, "#72182C");
+        } else if (item.type === "skyHeart") {
+          drawMiniHeart(ctx, itemPxX, item.y, 24, "#5B9BD5");
+        } else {
+          drawMiniCloud(ctx, itemPxX, item.y, 0.85, "#FFFFFF");
+        }
+
+        // Collision check
+        if (item.y >= catchZoneY - 10 && item.y <= h - 12 && Math.abs(itemPxX - basketPxX) <= 46) {
+          fallingItems.splice(i, 1);
+          catchPopups.push({ x: basketPxX, y: catchZoneY - 20, alpha: 1 });
+          onCatchSuccess();
+          continue;
+        }
+
+        if (item.y > h + 25) {
+          fallingItems.splice(i, 1);
+        }
+      }
+
+      // Draw Player Panda Basket
+      drawBasketPandaOnGameCanvas(ctx, basketPxX, h - 6);
+
+      // Draw "+1 🍷" popups
+      for (let i = catchPopups.length - 1; i >= 0; i--) {
+        const p = catchPopups[i];
+        p.y -= 1.2;
+        p.alpha -= 0.03;
+        if (p.alpha <= 0) {
+          catchPopups.splice(i, 1);
+          continue;
+        }
+        ctx.fillStyle = `rgba(114, 24, 44, ${p.alpha})`;
+        ctx.font = "bold 14px Quicksand, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("+1 ☁️", p.x, p.y);
+      }
+
+      if (catchGameActive) {
+        gameLoopRaf = requestAnimationFrame(updateCatchGameLoop);
+      }
+    }
+
+    function onCatchSuccess() {
+      if (catchScore >= TARGET_CATCH_SCORE) return;
+      catchScore++;
+      updateCatchUI();
+
+      if (catchScore >= TARGET_CATCH_SCORE) {
+        catchGameActive = false;
+        clearInterval(spawnTimer);
+        document.getElementById("catchWinOverlay").classList.remove("hidden");
+      }
+    }
+
+    function updateCatchUI() {
+      document.getElementById("catchScoreText").textContent = `${catchScore} / ${TARGET_CATCH_SCORE}`;
+      const pct = Math.min(100, (catchScore / TARGET_CATCH_SCORE) * 100);
+      document.getElementById("catchProgressFill").style.width = pct + "%";
+    }
+
+    function nudgeCatcher(deltaPct) {
+      catcherX = Math.max(14, Math.min(86, catcherX + deltaPct));
+    }
+
+    const catchArenaEl = document.getElementById("catchArena");
+    function handlePointerMoveArena(clientX) {
+      if (!catchGameActive) return;
+      const rect = catchArenaEl.getBoundingClientRect();
+      const relX = ((clientX - rect.left) / rect.width) * 100;
+      catcherX = Math.max(14, Math.min(86, relX));
+    }
+    catchArenaEl.addEventListener("pointermove", (e) => handlePointerMoveArena(e.clientX));
+    catchArenaEl.addEventListener("pointerdown", (e) => handlePointerMoveArena(e.clientX));
+
+    window.addEventListener("keydown", (e) => {
+      if (currentScreen !== 1 || !catchGameActive) return;
+      if (e.key === "ArrowLeft") nudgeCatcher(-8);
+      if (e.key === "ArrowRight") nudgeCatcher(8);
+    });
+
+    // ==================== PASSWORD CHECK ====================
+    function checkPassword() {
+      const input = document.getElementById("passwordInput");
+      const error = document.getElementById("passwordError");
+      const val = input.value.trim();
+
+      if (val === "0131") {
+        error.classList.add("hidden");
+        showToast("Yeay! Password benar 🐼☁️🍷");
+        setTimeout(() => goToScreen(3), 420);
+      } else {
+        error.classList.remove("hidden");
+        input.classList.remove("animate-shake");
+        void input.offsetWidth;
+        input.classList.add("animate-shake");
+      }
+    }
+
+    // ==================== RENDER WELCOME, WISHES & LETTER ====================
+    function renderWelcome() {
+      document.getElementById("welcomeTitle").textContent = appData.welcomeTitle;
+      document.getElementById("welcomeSubtitle").textContent = appData.welcomeSubtitle;
+      document.getElementById("welcomeDesc").textContent = appData.welcomeDesc;
+    }
+
+    function renderWishes() {
+      const container = document.getElementById("wishesContainer");
+      container.innerHTML = "";
+      appData.wishes.forEach((wishText, i) => {
+        const card = document.createElement("div");
+        card.className = "wish-item rounded-2xl border border-[#5B9BD5]/35 bg-[#EBF5FB]/75 p-4 cursor-pointer transition-all duration-300 hover:border-[#72182C]";
+        card.dataset.open = "false";
+        card.innerHTML = `
+          <div class="flex items-start gap-3">
+            <div class="wish-heart mt-0.5 w-7 h-7 rounded-full bg-white border border-[#72182C]/35 flex items-center justify-center shrink-0 transition-transform">
+              <span class="text-[#72182C] text-sm">♡</span>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#3B7BB8]">I wish... #${i + 1}</span>
+                <span class="wish-badge text-[11px] text-[#5C6B7A]">Tap untuk buka</span>
+              </div>
+              <p class="wish-body hidden mt-2 text-sm text-[#2C2228] leading-relaxed">
+                ${escapeHTML(wishText)}
+              </p>
+            </div>
+          </div>
+        `;
+        card.addEventListener("click", () => {
+          const isOpen = card.dataset.open === "true";
+          card.dataset.open = (!isOpen).toString();
+          card.querySelector(".wish-body").classList.toggle("hidden", isOpen);
+          card.querySelector(".wish-heart").innerHTML = !isOpen
+            ? `<span class="text-[#72182C] text-sm">♥</span>`
+            : `<span class="text-[#72182C] text-sm">♡</span>`;
+          card.querySelector(".wish-badge").textContent = !isOpen ? "Terbuka 🍷" : "Tap untuk buka";
+          card.classList.toggle("bg-[#F9EBEE]", !isOpen);
+          card.classList.toggle("border-[#72182C]/45", !isOpen);
+        });
+        container.appendChild(card);
+      });
+    }
+
+    function revealAllWishes() {
+      document.querySelectorAll(".wish-item").forEach(card => {
+        if (card.dataset.open === "false") card.click();
+      });
+    }
+
+    function renderLetter() {
+      document.getElementById("letterContentDisplay").textContent = appData.letter;
+    }
+
+    // ==================== SONGS & MEMORIES PLAYER ====================
+    let activeSongId = null;
+    let audioCtx = null;
+    let synthInterval = null;
+    let progressInterval = null;
+    let htmlAudioElement = new Audio();
+    let songProgress = {};
+
+    function getDefaultPolaroidArt(index) {
+      const themes = [
+        { bg1: "#D6EAF8", bg2: "#F9EBEE", label: "Memory #1", sub: "Sky Blue & Burgundy" },
+        { bg1: "#EBF5FB", bg2: "#F5DCE2", label: "Memory #2", sub: "Always With You" },
+        { bg1: "#D6EAF8", bg2: "#EBF5FB", label: "Memory #3", sub: "Forever & Always" }
+      ];
+      const t = themes[index % themes.length];
+      return `
+        <svg viewBox="0 0 200 220" class="w-full h-full object-cover">
+          <defs>
+            <linearGradient id="skyBurgundyGrad${index}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${t.bg1}"/>
+              <stop offset="100%" stop-color="${t.bg2}"/>
+            </linearGradient>
+          </defs>
+          <rect width="200" height="220" fill="url(#skyBurgundyGrad${index})"/>
+          <circle cx="100" cy="88" r="54" fill="#FFFFFF" opacity="0.8"/>
+          <g transform="translate(36, 48)">
+            <circle cx="24" cy="24" r="9" fill="#2E2328"/>
+            <circle cx="52" cy="24" r="9" fill="#2E2328"/>
+            <circle cx="38" cy="40" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"/>
+            <ellipse cx="30" cy="38" rx="6" ry="5" fill="#2E2328"/>
+            <ellipse cx="46" cy="38" rx="6" ry="5" fill="#2E2328"/>
+            <circle cx="31" cy="37" r="2" fill="#FFFFFF"/>
+            <circle cx="45" cy="37" r="2" fill="#FFFFFF"/>
+            <ellipse cx="24" cy="44" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"/>
+            <ellipse cx="38" cy="45" rx="3" ry="2" fill="#2E2328"/>
+            <circle cx="76" cy="26" r="9" fill="#2E2328"/>
+            <circle cx="104" cy="26" r="9" fill="#2E2328"/>
+            <circle cx="90" cy="42" r="23" fill="#FFFFFF" stroke="#3B2D33" stroke-width="2"/>
+            <ellipse cx="82" cy="40" rx="6" ry="5" fill="#2E2328"/>
+            <ellipse cx="98" cy="40" rx="6" ry="5" fill="#2E2328"/>
+            <circle cx="83" cy="39" r="2" fill="#FFFFFF"/>
+            <circle cx="97" cy="39" r="2" fill="#FFFFFF"/>
+            <ellipse cx="104" cy="46" rx="4" ry="2.5" fill="#E69AA8" opacity="0.8"/>
+            <ellipse cx="90" cy="47" rx="3" ry="2" fill="#2E2328"/>
+            <path d="M64 26 C64 26 54 18 54 12 C54 8 57 6 60 6 C62 6 63 7 64 9 C65 7 66 6 68 6 C71 6 74 8 74 12 C74 18 64 26 64 26 Z" fill="#72182C"/>
+          </g>
+          <text x="100" y="152" text-anchor="middle" fill="#72182C" font-family="Playfair Display, serif" font-size="15" font-weight="bold">${t.label}</text>
+          <text x="100" y="172" text-anchor="middle" fill="#3B7BB8" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">${t.sub}</text>
+        </svg>
+      `;
+    }
+
+    function renderSongs() {
+      const featuredGrid = document.getElementById("featuredSongsGrid");
+      const extraList = document.getElementById("extraSongsList");
+      featuredGrid.innerHTML = "";
+      extraList.innerHTML = "";
+
+      const featuredSongs = appData.songs.filter(s => s.featured);
+      const extraSongs = appData.songs.filter(s => !s.featured);
+
+      featuredSongs.forEach((song, idx) => {
+        const isPlaying = activeSongId === song.id;
+        const pct = songProgress[song.id] || 0;
+        const card = document.createElement("div");
+        card.className = `rounded-2xl p-3 bg-white text-[#2C2228] border border-[#5B9BD5]/35 shadow-md transition-transform duration-300 hover:scale-[1.03] hover:rotate-0 ${song.tilt || ""}`;
+
+        const imageSection = song.photo
+          ? `<img src="${song.photo}" alt="${escapeHTML(song.title)}" class="w-full h-full object-cover" onerror="this.style.display='none'"/>`
+          : getDefaultPolaroidArt(idx);
+
+        card.innerHTML = `
+          <div class="relative w-full aspect-[4/4.3] rounded-xl overflow-hidden mb-3 border border-[#5B9BD5]/25 bg-[#EBF5FB]">
+            ${imageSection}
+            ${isPlaying ? `
+              <div class="absolute bottom-2 right-2 px-2 py-1 rounded-full bg-[#72182C]/90 flex items-end gap-0.5 h-6">
+                <span class="w-1 bg-[#89C4F4] rounded-full eq-bar-1"></span>
+                <span class="w-1 bg-white rounded-full eq-bar-2"></span>
+                <span class="w-1 bg-[#89C4F4] rounded-full eq-bar-3"></span>
+              </div>
+            ` : ""}
+          </div>
+          <div class="text-left px-0.5">
+            <h3 class="font-bold text-sm text-[#72182C] truncate">${escapeHTML(song.title)}</h3>
+            <p class="text-[11px] text-[#3B7BB8] font-semibold truncate mb-2.5">${escapeHTML(song.artist)}</p>
+
+            <div class="w-full h-1.5 bg-[#EBF5FB] rounded-full overflow-hidden mb-2.5">
+              <div class="h-full bg-gradient-to-r from-[#5B9BD5] to-[#72182C] transition-all duration-300" style="width: ${pct}%"></div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <button onclick="toggleSong('${song.id}')" class="w-8 h-8 rounded-full bg-[#72182C] text-white hover:bg-[#90223A] flex items-center justify-center shadow-sm cursor-pointer">
+                ${isPlaying ? "❚❚" : "▶"}
+              </button>
+              <span class="text-[10px] font-bold text-[#3B7BB8]">
+                ${isPlaying ? "Playing..." : "Tap Play"}
+              </span>
+              <span class="text-xs">🐼</span>
+            </div>
+          </div>
+        `;
+        featuredGrid.appendChild(card);
+      });
+
+      extraSongs.forEach((song) => {
+        const isPlaying = activeSongId === song.id;
+        const pct = songProgress[song.id] || 0;
+        const row = document.createElement("div");
+        row.className = `flex items-center justify-between gap-3 p-2.5 rounded-xl border transition cursor-pointer ${
+          isPlaying
+            ? "bg-[#F9EBEE] border-[#72182C]"
+            : "bg-white border-[#5B9BD5]/25 hover:border-[#72182C]"
+        }`;
+        row.onclick = () => toggleSong(song.id);
+
+        row.innerHTML = `
+          <div class="flex items-center gap-3 min-w-0">
+            <button class="w-8 h-8 rounded-full shrink-0 flex items-center justify-center text-xs font-bold ${
+              isPlaying ? "bg-[#72182C] text-white" : "bg-[#EBF5FB] text-[#3B7BB8] border border-[#5B9BD5]/40"
+            }">
+              ${isPlaying ? "❚❚" : "▶"}
+            </button>
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-bold text-[#72182C] truncate">${escapeHTML(song.title)}</div>
+              <div class="text-[11px] text-[#3B7BB8] truncate">${escapeHTML(song.artist)}</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            ${isPlaying ? `
+              <div class="flex items-end gap-0.5 h-4">
+                <span class="w-1 bg-[#72182C] rounded-full eq-bar-1"></span>
+                <span class="w-1 bg-[#5B9BD5] rounded-full eq-bar-2"></span>
+                <span class="w-1 bg-[#72182C] rounded-full eq-bar-3"></span>
+              </div>
+            ` : `<span class="text-[11px] text-[#5C6B7A]">${pct > 0 ? Math.round(pct) + "%" : "Play"}</span>`}
+          </div>
+        `;
+        extraList.appendChild(row);
+      });
+    }
+
+    function stopAllAudio() {
+      if (synthInterval) {
+        clearInterval(synthInterval);
+        synthInterval = null;
+      }
+      if (progressInterval) {
+        clearInterval(progressInterval);
+        progressInterval = null;
+      }
+      htmlAudioElement.pause();
+      activeSongId = null;
+      renderSongs();
+    }
+
+    function toggleSong(songId) {
+      if (activeSongId === songId) {
+        stopAllAudio();
+        return;
+      }
+
+      stopAllAudio();
+      const song = appData.songs.find(s => s.id === songId);
+      if (!song) return;
+
+      activeSongId = songId;
+      if (!songProgress[songId] || songProgress[songId] >= 100) {
+        songProgress[songId] = 0;
+      }
+      renderSongs();
+
+      if (song.customAudio) {
+        htmlAudioElement.src = song.customAudio;
+        htmlAudioElement.play().catch(() => {
+          playMusicBoxMelody(song);
+        });
+        htmlAudioElement.ontimeupdate = () => {
+          if (htmlAudioElement.duration) {
+            songProgress[songId] = (htmlAudioElement.currentTime / htmlAudioElement.duration) * 100;
+            renderSongs();
+          }
+        };
+        htmlAudioElement.onended = () => {
+          songProgress[songId] = 100;
+          stopAllAudio();
+        };
+      } else {
+        playMusicBoxMelody(song);
+      }
+    }
+
+    function playMusicBoxMelody(song) {
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+
+        let noteIdx = 0;
+        const playStep = () => {
+          if (activeSongId !== song.id) return;
+          const freq = song.notes[noteIdx % song.notes.length];
+          noteIdx++;
+
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+          gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.14, audioCtx.currentTime + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.0008, audioCtx.currentTime + 0.65);
+
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.68);
+        };
+
+        playStep();
+        synthInterval = setInterval(playStep, song.tempo || 440);
+
+        progressInterval = setInterval(() => {
+          if (activeSongId !== song.id) return;
+          songProgress[song.id] = (songProgress[song.id] || 0) + 2.5;
+          if (songProgress[song.id] >= 100) {
+            songProgress[song.id] = 0;
+          }
+          renderSongs();
+        }, 500);
+      } catch (e) {
+        console.warn("Web Audio blocked", e);
+      }
+    }
+
+    // ==================== CUSTOMIZATION MODAL ====================
+    function openEditModal() {
+      document.getElementById("editWelcomeTitle").value = appData.welcomeTitle;
+      document.getElementById("editWelcomeSubtitle").value = appData.welcomeSubtitle;
+      document.getElementById("editWelcomeDesc").value = appData.welcomeDesc;
+
+      const clearBtn = document.getElementById("clearCustomPandaBtn");
+      clearBtn.classList.toggle("hidden", !appData.customPandaSticker);
+
+      const wishesDiv = document.getElementById("editWishesInputs");
+      wishesDiv.innerHTML = "";
+      appData.wishes.forEach((w, idx) => {
+        wishesDiv.innerHTML += `
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-[#72182C] w-6">#${idx + 1}</span>
+            <input type="text" data-wish-idx="${idx}" value="${escapeAttr(w)}"
+              class="edit-wish-field flex-1 rounded-xl bg-[#F4F9FD] border border-[#5B9BD5]/35 px-3 py-2 text-xs text-[#2C2228] focus:outline-none focus:border-[#72182C]"/>
+          </div>
+        `;
+      });
+
+      document.getElementById("editLetterInput").value = appData.letter;
+
+      const mediaDiv = document.getElementById("editMediaInputs");
+      mediaDiv.innerHTML = "";
+      appData.songs.forEach((song, idx) => {
+        mediaDiv.innerHTML += `
+          <div class="p-3 rounded-2xl bg-[#F4F9FD] border border-[#5B9BD5]/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-[#72182C]">
+                ${idx + 1}. ${song.featured ? "Kartu Polaroid Utama" : "Lagu Lainnya"}
+              </span>
+              <div class="flex items-center gap-2">
+                ${song.featured ? `
+                  <label class="text-[11px] font-semibold text-[#72182C] cursor-pointer bg-white hover:bg-[#F9EBEE] border border-[#72182C]/30 rounded-lg py-1 px-2.5">
+                    📷 ${song.photo ? "Ganti Foto" : "Upload Foto"}
+                    <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, '${song.id}')"/>
+                  </label>
+                ` : ""}
+                <label class="text-[11px] font-semibold text-white cursor-pointer bg-[#5B9BD5] hover:bg-[#3B7BB8] rounded-lg py-1 px-2.5">
+                  🎵 ${song.customAudio ? "MP3 Terpasang" : "Upload MP3"}
+                  <input type="file" accept="audio/*" class="hidden" onchange="handleAudioUpload(event, '${song.id}')"/>
+                </label>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <input type="text" data-song-title="${song.id}" value="${escapeAttr(song.title)}" placeholder="Judul Lagu"
+                class="edit-song-title rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#72182C] font-semibold focus:outline-none focus:border-[#72182C]"/>
+              <input type="text" data-song-artist="${song.id}" value="${escapeAttr(song.artist)}" placeholder="Penyanyi"
+                class="edit-song-artist rounded-lg bg-white border border-[#5B9BD5]/30 px-2.5 py-1.5 text-xs text-[#3B7BB8] focus:outline-none focus:border-[#72182C]"/>
+            </div>
+          </div>
+        `;
+      });
+
+      const modal = document.getElementById("editModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeEditModal() {
+      const modal = document.getElementById("editModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function handleCustomPandaUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        appData.customPandaSticker = e.target.result;
+        renderWelcomePanda();
+        showToast("Stiker panda berhasil diganti! 🐼");
+        openEditModal();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function clearCustomPanda() {
+      appData.customPandaSticker = "";
+      renderWelcomePanda();
+      showToast("Kembali ke ilustrasi panda default");
+      openEditModal();
+    }
+
+    function handlePhotoUpload(event, songId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          const canvas = document.createElement("canvas");
+          const maxDim = 650;
+          let w = img.width;
+          let h = img.height;
+          if (w > maxDim || h > maxDim) {
+            if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+            else { w = Math.round((w * maxDim) / h); h = maxDim; }
+          }
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+          const dataUrl = canvas.toDataURL("image/jpeg", 0.84);
+          const song = appData.songs.find(s => s.id === songId);
+          if (song) song.photo = dataUrl;
+          showToast("Foto berhasil dimuat! Klik Simpan Perubahan ☁️");
+          openEditModal();
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleAudioUpload(event, songId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const song = appData.songs.find(s => s.id === songId);
+        if (song) song.customAudio = e.target.result;
+        showToast("File MP3 berhasil dimuat! Klik Simpan Perubahan 🎵");
+        openEditModal();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveCustomizations() {
+      appData.welcomeTitle = document.getElementById("editWelcomeTitle").value.trim() || DEFAULT_DATA.welcomeTitle;
+      appData.welcomeSubtitle = document.getElementById("editWelcomeSubtitle").value.trim() || DEFAULT_DATA.welcomeSubtitle;
+      appData.welcomeDesc = document.getElementById("editWelcomeDesc").value.trim() || DEFAULT_DATA.welcomeDesc;
+
+      document.querySelectorAll(".edit-wish-field").forEach(input => {
+        const idx = parseInt(input.dataset.wishIdx, 10);
+        appData.wishes[idx] = input.value.trim() || DEFAULT_DATA.wishes[idx];
+      });
+      appData.letter = document.getElementById("editLetterInput").value;
+
+      document.querySelectorAll(".edit-song-title").forEach(input => {
+        const song = appData.songs.find(s => s.id === input.dataset.songTitle);
+        if (song && input.value.trim()) song.title = input.value.trim();
+      });
+      document.querySelectorAll(".edit-song-artist").forEach(input => {
+        const song = appData.songs.find(s => s.id === input.dataset.songArtist);
+        if (song && input.value.trim()) song.artist = input.value.trim();
+      });
+
+      try {
+        localStorage.setItem("monthversary_skyburgundy_v1", JSON.stringify(appData));
+      } catch (e) {
+        console.warn("Could not save to localStorage", e);
+      }
+
+      renderWelcome();
+      renderAllPandaCanvases();
+      renderWishes();
+      renderLetter();
+      renderSongs();
+      closeEditModal();
+      showToast("Perubahan berhasil disimpan! 🐼☁️🍷");
+    }
+
+    function resetToDefault() {
+      appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      localStorage.removeItem("monthversary_skyburgundy_v1");
+      renderWelcome();
+      renderAllPandaCanvases();
+      renderWishes();
+      renderLetter();
+      renderSongs();
+      closeEditModal();
+      showToast("Kembali ke pengaturan awal");
+    }
+
+    function downloadStandaloneHTML() {
+      const hideEdit = document.getElementById("hideEditOnExport").checked;
+      saveCustomizations();
+
+      const docClone = document.documentElement.cloneNode(true);
+      docClone.querySelectorAll(".screen").forEach((s, i) => {
+        s.classList.toggle("active", i === 0);
+      });
+
+      if (hideEdit) {
+        const editBtnClone = docClone.querySelector("#floatingEditBtn");
+        if (editBtnClone) editBtnClone.remove();
+      }
+
+      const injectScript = document.createElement("script");
+      injectScript.textContent = `window.__SAVED_STATE__ = ${JSON.stringify(appData)};`;
+      docClone.querySelector("head").appendChild(injectScript);
+
+      const finalHtml = "<!DOCTYPE html>\n" + docClone.outerHTML;
+      const blob = new Blob([finalHtml], { type: "text/html" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("File index.html siap kirim / upload GitHub berhasil diunduh! 🎁");
+    }
+
+    // ==================== HELPERS ====================
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add("hidden"), 3000);
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeAttr(str) {
+      return String(str).replace(/"/g, "&quot;");
+    }
+
+    // ==================== INITIALIZE ====================
+    window.addEventListener("DOMContentLoaded", () => {
+      renderWelcome();
+      renderAllPandaCanvases();
+      renderWishes();
+      renderLetter();
+      renderSongs();
+    });
+  </script>
+
+</body></html>
